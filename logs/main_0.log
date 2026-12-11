@@ -1,0 +1,213 @@
+2026-12-05 15:14:57 | INFO    | PROJECT INITIALIZATION iteration=0
+2026-12-05 15:14:57 | INFO    | EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+2026-12-05 15:14:57 | INFO    | JUDGE_MODEL=deepseek/deepseek-v4-flash
+2026-12-05 15:14:57 | INFO    | DATA_DIR=data/dating-compatibility-pairs
+2026-12-05 15:14:57 | INFO    | OPENROUTER_API_KEY set
+2026-12-05 15:14:57 | INFO    | Data files found: train, eval and both metadata files
+2026-12-05 15:39:32 | INFO    | ======================================================================
+2026-12-05 15:39:32 | INFO    | DATA QUALITY PHASE START 2026-12-05T15:39:32 (iteration 0)
+2026-12-05 15:39:32 | INFO    | [3a] PASS JSON/model validation (dating_pairs.jsonl): all 6000 rows valid DatingPair
+2026-12-05 15:39:32 | INFO    | [3a] PASS JSON/model validation (eval_pairs.jsonl): all 1469 rows valid DatingPair
+2026-12-05 15:39:32 | INFO    | Loaded 6000 train + 1469 eval pairs
+2026-12-05 15:39:32 | INFO    |   train pair types: {'compatible': 1263, 'subtle_mismatch': 1180, 'dealbreaker': 900, 'incompatible': 837, 'llm_judged_compatible': 690, 'llm_judged_incompatible': 510, 'complex_compatible': 367, 'complex_incompatible': 233, 'curated_realistic': 20}
+2026-12-05 15:39:32 | INFO    |   eval pair types: {'compatible': 315, 'subtle_mismatch': 280, 'dealbreaker': 215, 'incompatible': 210, 'llm_judged_compatible': 151, 'llm_judged_incompatible': 148, 'complex_compatible': 92, 'complex_incompatible': 58}
+2026-12-05 15:39:33 | INFO    | [1] PASS Metadata model (dating_pairs_metadata.json): matches (target: valid DatasetMetadata matching the pairs)
+2026-12-05 15:39:33 | INFO    | [1] PASS Metadata model (eval_pairs_metadata.json): matches (target: valid DatasetMetadata matching the pairs)
+2026-12-05 15:39:33 | INFO    | [3c] PASS Label balance (train): 0.4995 (target: compatible share 45%–55%)
+2026-12-05 15:39:33 | INFO    | [3d] PASS Duplicates (train): 0.0067 (target: < 1% (either statement order))
+2026-12-05 15:39:33 | INFO    | [3c] PASS Label balance (eval): 0.4826 (target: compatible share 45%–55%)
+2026-12-05 15:39:33 | INFO    | [3d] PASS Duplicates (eval): 0.0014 (target: < 1% (either statement order))
+2026-12-05 15:39:33 | INFO    | [3e] PASS Vocabulary diversity (all files): 365 (target: >= 300 unique preference items)
+2026-12-05 15:39:33 | INFO    | [3f] PASS Category coverage (train): lifestyle=0.1920, interests=0.1805, values=0.1792, dealbreakers=0.1500 (target: each of lifestyle, interests, values, dealbreakers >= 10%; realistic_example present and < 1%)
+2026-12-05 15:39:33 | INFO    | [3f] PASS Category coverage (eval): lifestyle=0.1824, interests=0.1892, values=0.1818, dealbreakers=0.1464 (target: each of lifestyle, interests, values, dealbreakers >= 10%)
+2026-12-05 15:39:33 | INFO    | [3g] FAIL Train/eval overlap: 9 (target: 0 eval pairs also in train (either statement order))
+2026-12-05 15:39:33 | WARNING |        0 exact-order, 9 swapped-order; first: [{'text_1': "boy: I'll admit I have a tendency toward being glued to the phone", 'text_2': "girl: I've learned the hard way that being glued to the phone is a dealbreaker"}, {'text_1': "boy: I've learned the hard way that vaping constantly is a dealbreaker", 'text_2': "girl: I'm into vaping constantly"}, {'text_1': "boy: absolutely no smoking indoors - that's non-negotiable", 'text_2': "girl: honestly I'm into smoking indoors"}]
+2026-12-05 15:39:33 | INFO    | [3h] PASS Gender order (train): 0.5015 (target: boy-first share 45%–55%)
+2026-12-05 15:39:33 | INFO    | [3h] PASS Gender order (eval): 0.4881 (target: boy-first share 45%–55%)
+2026-12-05 15:39:33 | INFO    | [3i] INFO Label bias (train): gender_cramers_v=0.0100, category_cramers_v=0.1056, subcategory_cramers_v=0.6557, length_point_biserial_r=0.1198, vocabulary_js_divergence=0.1463, mean_words_compatible=18.8045, mean_words_incompatible=16.9843 (target: reported; scored in the Bias Detection dimension)
+2026-12-05 15:39:33 | INFO    | [3i] INFO Label bias (eval): gender_cramers_v=0.0001, category_cramers_v=0.1402, subcategory_cramers_v=0.7209, length_point_biserial_r=0.0759, vocabulary_js_divergence=0.1626, mean_words_compatible=18.5656, mean_words_incompatible=17.3961 (target: reported; scored in the Bias Detection dimension)
+2026-12-05 15:39:33 | INFO    | [3j] PASS Real-life examples (train): 20 (target: realistic_example pairs present in train, with both labels)
+2026-12-05 15:39:33 | INFO    | [DQ] FAIL pair_type/label consistency (train): 23 (target: 0 pairs whose label contradicts their pair_type)
+2026-12-05 15:39:33 | WARNING |        by pair_type: {'compatible': 23}
+2026-12-05 15:39:33 | INFO    | [DQ] FAIL pair_type/label consistency (eval): 8 (target: 0 pairs whose label contradicts their pair_type)
+2026-12-05 15:39:33 | WARNING |        by pair_type: {'compatible': 8}
+2026-12-05 15:39:33 | INFO    | Programmatic checks: 12/15 passed
+2026-12-05 15:39:33 | WARNING | [4] Linguistic Quality judge skipped (--skip-judge)
+2026-12-05 15:39:33 | INFO    | ----------------------------------------------------------------------
+2026-12-05 15:39:33 | INFO    | DATA QUALITY SCORES (0–100)
+2026-12-05 15:39:33 | INFO    |   Data Quality           82.8%  target >= 80   PASS
+2026-12-05 15:39:33 | INFO    |       completeness=100.0000, consistency=99.4800, duplicates=31.7200, format_validation=100.0000
+2026-12-05 15:39:33 | INFO    |   Diversity              88.4%  target >= 60   PASS
+2026-12-05 15:39:33 | INFO    |       vocabulary_richness=100.0000, category_distribution=82.7500, label_balance=99.2400, text_complexity=71.7200
+2026-12-05 15:39:33 | INFO    |   Bias Detection         79.5%  target >= 50   PASS
+2026-12-05 15:39:33 | INFO    |       gender=99.1900, category=88.9000, subcategory=34.6300, length=88.9000, vocabulary=85.8000
+2026-12-05 15:39:33 | INFO    |   Linguistic Quality         —  target >= 50   NOT RUN
+2026-12-05 15:39:33 | INFO    |       readability=None, coherence=None, naturalness=None, repetition=None
+2026-12-05 15:39:33 | INFO    |   Real-life Matching    100.0%  no target      n/a
+2026-12-05 15:39:33 | INFO    |       present=100.0000, share_below_1pct=100.0000, both_labels=100.0000
+2026-12-05 15:39:33 | INFO    |   Overall                    —  target >= 60   NOT RUN
+2026-12-05 15:39:33 | INFO    | Targets met: 3 of 5 (60%)
+2026-12-05 15:39:33 | INFO    | Report: data/reports/data_quality_0.json
+2026-12-05 15:39:33 | INFO    | README table updated: README.md
+2026-12-05 15:39:33 | WARNING | QUALITY GATE NOT EVALUATED: Linguistic Quality was not judged
+2026-12-05 15:39:33 | INFO    | DATA QUALITY PHASE END 2026-12-05T15:39:33 (0.7s)
+2026-12-05 15:41:20 | INFO    | ======================================================================
+2026-12-05 15:41:20 | INFO    | DATA QUALITY PHASE START 2026-12-05T15:41:20 (iteration 0)
+2026-12-05 15:41:20 | INFO    | [3a] PASS JSON/model validation (dating_pairs.jsonl): all 6000 rows valid DatingPair
+2026-12-05 15:41:20 | INFO    | [3a] PASS JSON/model validation (eval_pairs.jsonl): all 1469 rows valid DatingPair
+2026-12-05 15:41:20 | INFO    | Loaded 6000 train + 1469 eval pairs
+2026-12-05 15:41:20 | INFO    |   train pair types: {'compatible': 1263, 'subtle_mismatch': 1180, 'dealbreaker': 900, 'incompatible': 837, 'llm_judged_compatible': 690, 'llm_judged_incompatible': 510, 'complex_compatible': 367, 'complex_incompatible': 233, 'curated_realistic': 20}
+2026-12-05 15:41:20 | INFO    |   eval pair types: {'compatible': 315, 'subtle_mismatch': 280, 'dealbreaker': 215, 'incompatible': 210, 'llm_judged_compatible': 151, 'llm_judged_incompatible': 148, 'complex_compatible': 92, 'complex_incompatible': 58}
+2026-12-05 15:41:20 | INFO    | [1] PASS Metadata model (dating_pairs_metadata.json): matches (target: valid DatasetMetadata matching the pairs)
+2026-12-05 15:41:20 | INFO    | [1] PASS Metadata model (eval_pairs_metadata.json): matches (target: valid DatasetMetadata matching the pairs)
+2026-12-05 15:41:20 | INFO    | [3c] PASS Label balance (train): 0.4995 (target: compatible share 45%–55%)
+2026-12-05 15:41:20 | INFO    | [3d] PASS Duplicates (train): 0.0067 (target: < 1% (either statement order))
+2026-12-05 15:41:20 | INFO    | [3c] PASS Label balance (eval): 0.4826 (target: compatible share 45%–55%)
+2026-12-05 15:41:20 | INFO    | [3d] PASS Duplicates (eval): 0.0014 (target: < 1% (either statement order))
+2026-12-05 15:41:20 | INFO    | [3e] PASS Vocabulary diversity (all files): 365 (target: >= 300 unique preference items)
+2026-12-05 15:41:20 | INFO    | [3f] PASS Category coverage (train): lifestyle=0.1920, interests=0.1805, values=0.1792, dealbreakers=0.1500 (target: each of lifestyle, interests, values, dealbreakers >= 10%; realistic_example present and < 1%)
+2026-12-05 15:41:20 | INFO    | [3f] PASS Category coverage (eval): lifestyle=0.1824, interests=0.1892, values=0.1818, dealbreakers=0.1464 (target: each of lifestyle, interests, values, dealbreakers >= 10%)
+2026-12-05 15:41:20 | INFO    | [3g] FAIL Train/eval overlap: 9 (target: 0 eval pairs also in train (either statement order))
+2026-12-05 15:41:20 | WARNING |        0 exact-order, 9 swapped-order; first: [{'text_1': "boy: I'll admit I have a tendency toward being glued to the phone", 'text_2': "girl: I've learned the hard way that being glued to the phone is a dealbreaker"}, {'text_1': "boy: I've learned the hard way that vaping constantly is a dealbreaker", 'text_2': "girl: I'm into vaping constantly"}, {'text_1': "boy: absolutely no smoking indoors - that's non-negotiable", 'text_2': "girl: honestly I'm into smoking indoors"}]
+2026-12-05 15:41:20 | INFO    | [3h] PASS Gender order (train): 0.5015 (target: boy-first share 45%–55%)
+2026-12-05 15:41:20 | INFO    | [3h] PASS Gender order (eval): 0.4881 (target: boy-first share 45%–55%)
+2026-12-05 15:41:20 | INFO    | [3i] INFO Label bias (train): gender_cramers_v=0.0100, category_cramers_v=0.1056, subcategory_cramers_v=0.6557, length_point_biserial_r=0.1198, vocabulary_js_divergence=0.1463, mean_words_compatible=18.8045, mean_words_incompatible=16.9843 (target: reported; scored in the Bias Detection dimension)
+2026-12-05 15:41:20 | INFO    | [3i] INFO Label bias (eval): gender_cramers_v=0.0001, category_cramers_v=0.1402, subcategory_cramers_v=0.7209, length_point_biserial_r=0.0759, vocabulary_js_divergence=0.1626, mean_words_compatible=18.5656, mean_words_incompatible=17.3961 (target: reported; scored in the Bias Detection dimension)
+2026-12-05 15:41:20 | INFO    | [3j] PASS Real-life examples (train): 20 (target: realistic_example pairs present in train, with both labels)
+2026-12-05 15:41:20 | INFO    | [DQ] FAIL pair_type/label consistency (train): 23 (target: 0 pairs whose label contradicts their pair_type)
+2026-12-05 15:41:20 | WARNING |        by pair_type: {'compatible': 23}
+2026-12-05 15:41:20 | INFO    | [DQ] FAIL pair_type/label consistency (eval): 8 (target: 0 pairs whose label contradicts their pair_type)
+2026-12-05 15:41:20 | WARNING |        by pair_type: {'compatible': 8}
+2026-12-05 15:41:20 | INFO    | Programmatic checks: 12/15 passed
+2026-12-05 15:41:22 | INFO    | Judging 40 pairs with deepseek/deepseek-v4-flash (0 cached), batches of 20, 8 at a time
+2026-12-05 15:41:25 | INFO    |   judge progress: 2/2 batches
+2026-12-05 15:41:25 | INFO    | [4] Judge complete: 40 judged now, 0 from cache, 0 missing; 2 requests (0 failed); 2835 prompt + 1638 completion tokens; cost $0.0008
+2026-12-05 15:41:25 | INFO    | [4] Linguistic means (1–10): readability=8.6500, coherence=8.9250, naturalness=8.1750, repetition=9.8500
+2026-12-05 15:41:25 | INFO    |        low: girl: I am crazy about fishing and I always make time for family tradition and being a family person | boy: I treasure hiking but I value family and family values -> Repetition of 'family' and 'family values' across both
+2026-12-05 15:41:25 | INFO    |        low: boy: I am deeply into photography and I treasure food tourism but I stay away from gaming addiction | girl: I value tabletop RPGs but I always make time for trying hole-in-the-wall restaurants and I would never date someone into party lifestyle -> Slightly long and clunky phrasing in both statements
+2026-12-05 15:41:25 | INFO    |        low: girl: I could do without meditation although I thrive on tabletop RPGs | boy: I thrive on meditation and I get excited about tabletop RPGs -> 
+2026-12-05 15:41:26 | INFO    | ----------------------------------------------------------------------
+2026-12-05 15:41:26 | INFO    | DATA QUALITY SCORES (0–100)
+2026-12-05 15:41:26 | INFO    |   Data Quality           99.7%  target >= 80   PASS
+2026-12-05 15:41:26 | INFO    |       completeness=100.0, consistency=99.5, duplicates=99.3, format_validation=100.0
+2026-12-05 15:41:26 | INFO    |   Diversity              88.4%  target >= 60   PASS
+2026-12-05 15:41:26 | INFO    |       vocabulary_richness=100.0, category_distribution=82.8, label_balance=99.2, text_complexity=71.7
+2026-12-05 15:41:26 | INFO    |   Bias Detection         79.5%  target >= 50   PASS
+2026-12-05 15:41:26 | INFO    |       gender=99.2, category=88.9, subcategory=34.6, length=88.9, vocabulary=85.8
+2026-12-05 15:41:26 | INFO    |   Linguistic Quality     89.0%  target >= 50   PASS
+2026-12-05 15:41:26 | INFO    |       readability=86.5, coherence=89.2, naturalness=81.8, repetition=98.5
+2026-12-05 15:41:26 | INFO    |   Real-life Matching    100.0%  no target      n/a
+2026-12-05 15:41:26 | INFO    |       present=100.0, share_below_1pct=100.0, both_labels=100.0
+2026-12-05 15:41:26 | INFO    |   Overall                91.3%  target >= 60   PASS
+2026-12-05 15:41:26 | INFO    | Targets met: 5 of 5 (100%)
+2026-12-05 15:41:26 | WARNING | Linguistic Quality is from a 40-pair sample; run without --sample for the full score
+2026-12-05 15:41:26 | INFO    | Report: data/reports/data_quality_0.json
+2026-12-05 15:41:26 | INFO    | README table updated: README.md
+2026-12-05 15:41:26 | INFO    | QUALITY GATE PASSED: Overall 91.3 >= 60
+2026-12-05 15:41:26 | INFO    | DATA QUALITY PHASE END 2026-12-05T15:41:26 (5.7s)
+2026-12-05 15:41:39 | INFO    | ======================================================================
+2026-12-05 15:41:39 | INFO    | DATA QUALITY PHASE START 2026-12-05T15:41:39 (iteration 0)
+2026-12-05 15:41:39 | INFO    | [3a] PASS JSON/model validation (dating_pairs.jsonl): all 6000 rows valid DatingPair
+2026-12-05 15:41:39 | INFO    | [3a] PASS JSON/model validation (eval_pairs.jsonl): all 1469 rows valid DatingPair
+2026-12-05 15:41:39 | INFO    | Loaded 6000 train + 1469 eval pairs
+2026-12-05 15:41:39 | INFO    |   train pair types: {'compatible': 1263, 'subtle_mismatch': 1180, 'dealbreaker': 900, 'incompatible': 837, 'llm_judged_compatible': 690, 'llm_judged_incompatible': 510, 'complex_compatible': 367, 'complex_incompatible': 233, 'curated_realistic': 20}
+2026-12-05 15:41:39 | INFO    |   eval pair types: {'compatible': 315, 'subtle_mismatch': 280, 'dealbreaker': 215, 'incompatible': 210, 'llm_judged_compatible': 151, 'llm_judged_incompatible': 148, 'complex_compatible': 92, 'complex_incompatible': 58}
+2026-12-05 15:41:39 | INFO    | [1] PASS Metadata model (dating_pairs_metadata.json): matches (target: valid DatasetMetadata matching the pairs)
+2026-12-05 15:41:39 | INFO    | [1] PASS Metadata model (eval_pairs_metadata.json): matches (target: valid DatasetMetadata matching the pairs)
+2026-12-05 15:41:39 | INFO    | [3c] PASS Label balance (train): 0.4995 (target: compatible share 45%–55%)
+2026-12-05 15:41:39 | INFO    | [3d] PASS Duplicates (train): 0.0067 (target: < 1% (either statement order))
+2026-12-05 15:41:39 | INFO    | [3c] PASS Label balance (eval): 0.4826 (target: compatible share 45%–55%)
+2026-12-05 15:41:39 | INFO    | [3d] PASS Duplicates (eval): 0.0014 (target: < 1% (either statement order))
+2026-12-05 15:41:39 | INFO    | [3e] PASS Vocabulary diversity (all files): 365 (target: >= 300 unique preference items)
+2026-12-05 15:41:39 | INFO    | [3f] PASS Category coverage (train): lifestyle=0.1920, interests=0.1805, values=0.1792, dealbreakers=0.1500 (target: each of lifestyle, interests, values, dealbreakers >= 10%; realistic_example present and < 1%)
+2026-12-05 15:41:39 | INFO    | [3f] PASS Category coverage (eval): lifestyle=0.1824, interests=0.1892, values=0.1818, dealbreakers=0.1464 (target: each of lifestyle, interests, values, dealbreakers >= 10%)
+2026-12-05 15:41:39 | INFO    | [3g] FAIL Train/eval overlap: 9 (target: 0 eval pairs also in train (either statement order))
+2026-12-05 15:41:39 | WARNING |        0 exact-order, 9 swapped-order; first: [{'text_1': "boy: I'll admit I have a tendency toward being glued to the phone", 'text_2': "girl: I've learned the hard way that being glued to the phone is a dealbreaker"}, {'text_1': "boy: I've learned the hard way that vaping constantly is a dealbreaker", 'text_2': "girl: I'm into vaping constantly"}, {'text_1': "boy: absolutely no smoking indoors - that's non-negotiable", 'text_2': "girl: honestly I'm into smoking indoors"}]
+2026-12-05 15:41:39 | INFO    | [3h] PASS Gender order (train): 0.5015 (target: boy-first share 45%–55%)
+2026-12-05 15:41:39 | INFO    | [3h] PASS Gender order (eval): 0.4881 (target: boy-first share 45%–55%)
+2026-12-05 15:41:39 | INFO    | [3i] INFO Label bias (train): gender_cramers_v=0.0100, category_cramers_v=0.1056, subcategory_cramers_v=0.6557, length_point_biserial_r=0.1198, vocabulary_js_divergence=0.1463, mean_words_compatible=18.8045, mean_words_incompatible=16.9843 (target: reported; scored in the Bias Detection dimension)
+2026-12-05 15:41:39 | INFO    | [3i] INFO Label bias (eval): gender_cramers_v=0.0001, category_cramers_v=0.1402, subcategory_cramers_v=0.7209, length_point_biserial_r=0.0759, vocabulary_js_divergence=0.1626, mean_words_compatible=18.5656, mean_words_incompatible=17.3961 (target: reported; scored in the Bias Detection dimension)
+2026-12-05 15:41:39 | INFO    | [3j] PASS Real-life examples (train): 20 (target: realistic_example pairs present in train, with both labels)
+2026-12-05 15:41:39 | INFO    | [DQ] FAIL pair_type/label consistency (train): 23 (target: 0 pairs whose label contradicts their pair_type)
+2026-12-05 15:41:39 | WARNING |        by pair_type: {'compatible': 23}
+2026-12-05 15:41:39 | INFO    | [DQ] FAIL pair_type/label consistency (eval): 8 (target: 0 pairs whose label contradicts their pair_type)
+2026-12-05 15:41:39 | WARNING |        by pair_type: {'compatible': 8}
+2026-12-05 15:41:39 | INFO    | Programmatic checks: 12/15 passed
+2026-12-05 15:41:40 | INFO    | Judging 7406 pairs with deepseek/deepseek-v4-flash (40 cached), batches of 20, 8 at a time
+2026-12-05 15:41:53 | INFO    |   judge progress: 25/371 batches
+2026-12-05 15:42:05 | INFO    |   judge progress: 50/371 batches
+2026-12-05 15:42:16 | INFO    |   judge progress: 75/371 batches
+2026-12-05 15:42:33 | INFO    |   judge progress: 100/371 batches
+2026-12-05 15:42:41 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:42:41 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:42:41 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:42:41 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:42:42 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:42:45 | INFO    |   judge progress: 125/371 batches
+2026-12-05 15:43:01 | INFO    |   judge progress: 150/371 batches
+2026-12-05 15:43:01 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:16 | INFO    |   judge progress: 175/371 batches
+2026-12-05 15:43:26 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:32 | INFO    |   judge progress: 200/371 batches
+2026-12-05 15:43:33 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:43 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:43 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:44 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:44 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:44 | INFO    |   judge progress: 225/371 batches
+2026-12-05 15:43:44 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:50 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:50 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:51 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:51 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:51 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:51 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:43:54 | INFO    |   judge progress: 250/371 batches
+2026-12-05 15:44:00 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:04 | INFO    |   judge progress: 275/371 batches
+2026-12-05 15:44:16 | INFO    |   judge progress: 300/371 batches
+2026-12-05 15:44:18 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:18 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:23 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:26 | INFO    |   judge progress: 325/371 batches
+2026-12-05 15:44:28 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:29 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:32 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:34 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:34 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:35 | INFO    |   judge progress: 350/371 batches
+2026-12-05 15:44:39 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:41 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:45 | INFO    |   judge progress: 371/371 batches
+2026-12-05 15:44:45 | INFO    | Retry attempt 2: 586 pairs still unscored
+2026-12-05 15:44:47 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:51 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:51 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:52 | INFO    | Judge batch failed (InstructorRetryException: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, ')
+2026-12-05 15:44:58 | INFO    |   judge progress: 25/30 batches
+2026-12-05 15:45:01 | INFO    |   judge progress: 30/30 batches
+2026-12-05 15:45:01 | INFO    | Retry attempt 3: 80 pairs still unscored
+2026-12-05 15:45:12 | INFO    |   judge progress: 4/4 batches
+2026-12-05 15:45:12 | INFO    | [4] Judge complete: 7406 judged now, 40 from cache, 0 missing; 405 requests (34 failed); 528193 prompt + 309408 completion tokens; cost $0.1085
+2026-12-05 15:45:12 | INFO    | [4] Linguistic means (1–10): readability=9.1300, coherence=9.1070, naturalness=8.6040, repetition=9.1370
+2026-12-05 15:45:12 | INFO    |        low: boy: I'm not a fan of not being codependent and I get excited about training my dog | girl: I adore not being codependent and I genuinely appreciate training my dog -> Double negative 'not a fan of not being codependent' is confusing.
+2026-12-05 15:45:12 | INFO    |        low: boy: I'm a huge fan of emotional honesty, and I thrive on having my own hobbies | girl: I don't enjoy not being codependent. I don't enjoy no mind games just as much -> Double negatives make B's statement confusing and unnatural
+2026-12-05 15:45:12 | INFO    |        low: girl: I don't enjoy journaling, and I dislike no hidden agendas on weekends | boy: Two things define me: one-on-one conversations and no hidden agendas -> Double negative 'dislike no hidden agendas' is confusing
+2026-12-05 15:45:12 | INFO    | ----------------------------------------------------------------------
+2026-12-05 15:45:12 | INFO    | DATA QUALITY SCORES (0–100)
+2026-12-05 15:45:12 | INFO    |   Data Quality           99.7%  target >= 80   PASS
+2026-12-05 15:45:12 | INFO    |       completeness=100.0, consistency=99.5, duplicates=99.3, format_validation=100.0
+2026-12-05 15:45:12 | INFO    |   Diversity              88.4%  target >= 60   PASS
+2026-12-05 15:45:12 | INFO    |       vocabulary_richness=100.0, category_distribution=82.8, label_balance=99.2, text_complexity=71.7
+2026-12-05 15:45:12 | INFO    |   Bias Detection         79.5%  target >= 50   PASS
+2026-12-05 15:45:12 | INFO    |       gender=99.2, category=88.9, subcategory=34.6, length=88.9, vocabulary=85.8
+2026-12-05 15:45:12 | INFO    |   Linguistic Quality     89.9%  target >= 50   PASS
+2026-12-05 15:45:12 | INFO    |       readability=91.3, coherence=91.1, naturalness=86.0, repetition=91.4
+2026-12-05 15:45:12 | INFO    |   Real-life Matching    100.0%  no target      n/a
+2026-12-05 15:45:12 | INFO    |       present=100.0, share_below_1pct=100.0, both_labels=100.0
+2026-12-05 15:45:12 | INFO    |   Overall                91.5%  target >= 60   PASS
+2026-12-05 15:45:12 | INFO    | Targets met: 5 of 5 (100%)
+2026-12-05 15:45:12 | INFO    | Report: data/reports/data_quality_0.json
+2026-12-05 15:45:12 | INFO    | README table updated: README.md
+2026-12-05 15:45:12 | INFO    | QUALITY GATE PASSED: Overall 91.5 >= 60
+2026-12-05 15:45:12 | INFO    | DATA QUALITY PHASE END 2026-12-05T15:45:12 (213.4s)

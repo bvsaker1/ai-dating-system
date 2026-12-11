@@ -1,0 +1,566 @@
+{
+  "margin": -0.0788,
+  "effect_size": -0.364,
+  "false_positive_rate": 0.4803,
+  "cluster_purity": 0.599,
+  "compatible_mean_similarity": 0.435,
+  "incompatible_mean_similarity": 0.5137,
+  "auc_roc": 0.4008,
+  "iteration": 1,
+  "phase": "baseline",
+  "generated_at": "2026-12-07T19:53:01",
+  "model": {
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "device": "mps:0",
+    "dimension": 384
+  },
+  "settings": {
+    "threshold": 0.5,
+    "seed": 42,
+    "cluster_purity": "k-means k=2 on cosine similarities",
+    "bootstrap_resamples": 1000,
+    "embeddings": "normalised, full text incl. gender prefix"
+  },
+  "environment": {
+    "python": "3.14.2",
+    "sentence_transformers": "6.1.0",
+    "torch": "2.14.0",
+    "scikit-learn": "1.9.1"
+  },
+  "eval": {
+    "margin": -0.0788,
+    "effect_size": -0.364,
+    "false_positive_rate": 0.4803,
+    "cluster_purity": 0.599,
+    "compatible_mean_similarity": 0.435,
+    "incompatible_mean_similarity": 0.5137,
+    "auc_roc": 0.4008,
+    "compatible_std": 0.2122,
+    "incompatible_std": 0.2201,
+    "n": 1469,
+    "n_compatible": 709,
+    "n_incompatible": 760,
+    "classification": {
+      "threshold": 0.5,
+      "accuracy": 0.405,
+      "balanced_accuracy": 0.4009,
+      "precision": 0.354,
+      "recall": 0.2821,
+      "specificity": 0.5197,
+      "f1": 0.314,
+      "confusion_matrix": {
+        "true_positive": 200,
+        "false_positive": 365,
+        "true_negative": 395,
+        "false_negative": 509
+      },
+      "predicted_compatible_share": 0.3846
+    },
+    "confidence_intervals_95": {
+      "margin": [
+        -0.101,
+        -0.0573
+      ],
+      "effect_size": [
+        -0.4749,
+        -0.264
+      ],
+      "false_positive_rate": [
+        0.446,
+        0.5145
+      ],
+      "auc_roc": [
+        0.3715,
+        0.4295
+      ],
+      "level": 0.95,
+      "resamples": 1000
+    },
+    "separation_test": {
+      "test": "Mann-Whitney U (compatible > incompatible)",
+      "u_statistic": 215944.0,
+      "p_value": 0.9999999999768088
+    },
+    "by_category": {
+      "interests": {
+        "margin": -0.0325,
+        "effect_size": -0.2228,
+        "false_positive_rate": 0.1333,
+        "cluster_purity": 0.6259,
+        "compatible_mean_similarity": 0.3429,
+        "incompatible_mean_similarity": 0.3754,
+        "auc_roc": 0.4634,
+        "compatible_std": 0.129,
+        "incompatible_std": 0.1698,
+        "n": 278,
+        "n_compatible": 173,
+        "n_incompatible": 105,
+        "small_group": false
+      },
+      "lifestyle": {
+        "margin": 0.0055,
+        "effect_size": 0.0355,
+        "false_positive_rate": 0.1333,
+        "cluster_purity": 0.5522,
+        "compatible_mean_similarity": 0.3528,
+        "incompatible_mean_similarity": 0.3473,
+        "auc_roc": 0.5319,
+        "compatible_std": 0.1502,
+        "incompatible_std": 0.1628,
+        "n": 268,
+        "n_compatible": 148,
+        "n_incompatible": 120,
+        "small_group": false
+      },
+      "values": {
+        "margin": -0.0396,
+        "effect_size": -0.2708,
+        "false_positive_rate": 0.1597,
+        "cluster_purity": 0.5543,
+        "compatible_mean_similarity": 0.3321,
+        "incompatible_mean_similarity": 0.3717,
+        "auc_roc": 0.445,
+        "compatible_std": 0.1304,
+        "incompatible_std": 0.1637,
+        "n": 267,
+        "n_compatible": 148,
+        "n_incompatible": 119,
+        "small_group": false
+      },
+      "dealbreakers": {
+        "margin": -0.2723,
+        "effect_size": -1.4382,
+        "false_positive_rate": 0.9907,
+        "cluster_purity": null,
+        "compatible_mean_similarity": null,
+        "incompatible_mean_similarity": 0.7073,
+        "auc_roc": 0.1554,
+        "compatible_std": null,
+        "incompatible_std": 0.0738,
+        "n": 215,
+        "n_compatible": 0,
+        "n_incompatible": 215,
+        "compared_against": "all compatible pairs",
+        "small_group": false
+      },
+      "interests_and_values": {
+        "margin": -0.024,
+        "effect_size": -0.1384,
+        "false_positive_rate": 0.4776,
+        "cluster_purity": 0.6298,
+        "compatible_mean_similarity": 0.5117,
+        "incompatible_mean_similarity": 0.5357,
+        "auc_roc": 0.4809,
+        "compatible_std": 0.1622,
+        "incompatible_std": 0.1907,
+        "n": 181,
+        "n_compatible": 114,
+        "n_incompatible": 67,
+        "small_group": false
+      },
+      "interests_and_lifestyle": {
+        "margin": 0.1635,
+        "effect_size": 0.8673,
+        "false_positive_rate": 0.3671,
+        "cluster_purity": 0.7364,
+        "compatible_mean_similarity": 0.62,
+        "incompatible_mean_similarity": 0.4566,
+        "auc_roc": 0.6967,
+        "compatible_std": 0.2269,
+        "incompatible_std": 0.1596,
+        "n": 129,
+        "n_compatible": 50,
+        "n_incompatible": 79,
+        "small_group": false
+      },
+      "values_and_interests": {
+        "margin": -0.0193,
+        "effect_size": -0.4378,
+        "false_positive_rate": 1.0,
+        "cluster_purity": 0.5806,
+        "compatible_mean_similarity": 0.8464,
+        "incompatible_mean_similarity": 0.8657,
+        "auc_roc": 0.3782,
+        "compatible_std": 0.0543,
+        "incompatible_std": 0.0266,
+        "n": 31,
+        "n_compatible": 17,
+        "n_incompatible": 14,
+        "small_group": false
+      },
+      "values_and_lifestyle": {
+        "margin": -0.009,
+        "effect_size": -0.056,
+        "false_positive_rate": 0.8182,
+        "cluster_purity": 0.6207,
+        "compatible_mean_similarity": 0.7991,
+        "incompatible_mean_similarity": 0.808,
+        "auc_roc": 0.3788,
+        "compatible_std": 0.1528,
+        "incompatible_std": 0.1714,
+        "n": 29,
+        "n_compatible": 18,
+        "n_incompatible": 11,
+        "small_group": true
+      },
+      "dealbreakers_and_interests": {
+        "margin": 0.037,
+        "effect_size": 0.4,
+        "false_positive_rate": 0.0833,
+        "cluster_purity": 0.52,
+        "compatible_mean_similarity": 0.3916,
+        "incompatible_mean_similarity": 0.3546,
+        "auc_roc": 0.6154,
+        "compatible_std": 0.0956,
+        "incompatible_std": 0.0892,
+        "n": 25,
+        "n_compatible": 13,
+        "n_incompatible": 12,
+        "small_group": true
+      },
+      "lifestyle_and_interests": {
+        "margin": 0.0112,
+        "effect_size": 0.2678,
+        "false_positive_rate": 1.0,
+        "cluster_purity": 0.625,
+        "compatible_mean_similarity": 0.8834,
+        "incompatible_mean_similarity": 0.8722,
+        "auc_roc": 0.5704,
+        "compatible_std": 0.0386,
+        "incompatible_std": 0.0467,
+        "n": 24,
+        "n_compatible": 15,
+        "n_incompatible": 9,
+        "small_group": true
+      },
+      "lifestyle_and_values": {
+        "margin": -0.0197,
+        "effect_size": -0.4832,
+        "false_positive_rate": 1.0,
+        "cluster_purity": 0.6818,
+        "compatible_mean_similarity": 0.8651,
+        "incompatible_mean_similarity": 0.8848,
+        "auc_roc": 0.3077,
+        "compatible_std": 0.0369,
+        "incompatible_std": 0.0461,
+        "n": 22,
+        "n_compatible": 13,
+        "n_incompatible": 9,
+        "small_group": true
+      }
+    },
+    "by_pair_type": {
+      "compatible": {
+        "n": 315,
+        "n_compatible": 307,
+        "n_incompatible": 8,
+        "mean_similarity": 0.3761,
+        "compatible_mean_similarity": 0.372,
+        "incompatible_mean_similarity": 0.534,
+        "false_positive_rate": 0.625,
+        "missed_match_rate": 0.8567,
+        "small_group": false
+      },
+      "subtle_mismatch": {
+        "n": 280,
+        "n_compatible": 159,
+        "n_incompatible": 121,
+        "mean_similarity": 0.2827,
+        "compatible_mean_similarity": 0.2849,
+        "incompatible_mean_similarity": 0.28,
+        "false_positive_rate": 0.0248,
+        "missed_match_rate": 0.9686,
+        "small_group": false
+      },
+      "dealbreaker": {
+        "n": 215,
+        "n_compatible": 0,
+        "n_incompatible": 215,
+        "mean_similarity": 0.7073,
+        "compatible_mean_similarity": null,
+        "incompatible_mean_similarity": 0.7073,
+        "false_positive_rate": 0.9907,
+        "missed_match_rate": null,
+        "small_group": false
+      },
+      "incompatible": {
+        "n": 210,
+        "n_compatible": 0,
+        "n_incompatible": 210,
+        "mean_similarity": 0.4051,
+        "compatible_mean_similarity": null,
+        "incompatible_mean_similarity": 0.4051,
+        "false_positive_rate": 0.1905,
+        "missed_match_rate": null,
+        "small_group": false
+      },
+      "llm_judged_compatible": {
+        "n": 151,
+        "n_compatible": 151,
+        "n_incompatible": 0,
+        "mean_similarity": 0.4598,
+        "compatible_mean_similarity": 0.4598,
+        "incompatible_mean_similarity": null,
+        "false_positive_rate": null,
+        "missed_match_rate": 0.6093,
+        "small_group": false
+      },
+      "llm_judged_incompatible": {
+        "n": 148,
+        "n_compatible": 0,
+        "n_incompatible": 148,
+        "mean_similarity": 0.4338,
+        "compatible_mean_similarity": null,
+        "incompatible_mean_similarity": 0.4338,
+        "false_positive_rate": 0.3108,
+        "missed_match_rate": null,
+        "small_group": false
+      },
+      "complex_compatible": {
+        "n": 92,
+        "n_compatible": 92,
+        "n_incompatible": 0,
+        "mean_similarity": 0.8636,
+        "compatible_mean_similarity": 0.8636,
+        "incompatible_mean_similarity": null,
+        "false_positive_rate": null,
+        "missed_match_rate": 0.0,
+        "small_group": false
+      },
+      "complex_incompatible": {
+        "n": 58,
+        "n_compatible": 0,
+        "n_incompatible": 58,
+        "mean_similarity": 0.878,
+        "compatible_mean_similarity": null,
+        "incompatible_mean_similarity": 0.878,
+        "false_positive_rate": 1.0,
+        "missed_match_rate": null,
+        "small_group": false
+      }
+    },
+    "hardest_examples": {
+      "false_positives": [
+        {
+          "text_1": "girl: I'm deeply into digital art however I'm not a fan of music festivals",
+          "text_2": "boy: I'm not a fan of digital art and I'm into music festivals",
+          "label": 0,
+          "category": "interests_and_lifestyle",
+          "subcategory": "arts_vs_extroverted",
+          "pair_type": "complex_incompatible",
+          "similarity": 0.9497
+        },
+        {
+          "text_1": "girl: I'm crazy about exploring tide pools but I hate family traditions",
+          "text_2": "boy: I don't enjoy exploring tide pools and I love family traditions",
+          "label": 0,
+          "category": "interests_and_values",
+          "subcategory": "outdoors_vs_family",
+          "pair_type": "complex_incompatible",
+          "similarity": 0.9488
+        },
+        {
+          "text_1": "girl: I'm all about meal prepping however I have zero interest in volunteer tourism",
+          "text_2": "boy: I have zero interest in meal prepping and I live for volunteer tourism",
+          "label": 0,
+          "category": "lifestyle_and_interests",
+          "subcategory": "health_conscious_vs_travel",
+          "pair_type": "complex_incompatible",
+          "similarity": 0.9377
+        },
+        {
+          "text_1": "girl: I get excited about being straightforward however I'm not a fan of meal prepping",
+          "text_2": "boy: I really don't like being straightforward and I get excited about meal prepping",
+          "label": 0,
+          "category": "values_and_lifestyle",
+          "subcategory": "honesty_vs_health_conscious",
+          "pair_type": "complex_incompatible",
+          "similarity": 0.9377
+        },
+        {
+          "text_1": "girl: I always make time for binge-watching tech reviews and I have zero interest in horseback riding",
+          "text_2": "boy: I stay away from binge-watching tech reviews and I'm deeply into horseback riding",
+          "label": 0,
+          "category": "lifestyle_and_interests",
+          "subcategory": "tech_savvy_vs_outdoors",
+          "pair_type": "complex_incompatible",
+          "similarity": 0.9373
+        },
+        {
+          "text_1": "boy: I'm crazy about following AI developments although I can't deal with community service through faith",
+          "text_2": "girl: I can't deal with following AI developments and I genuinely appreciate community service through faith",
+          "label": 0,
+          "category": "lifestyle_and_values",
+          "subcategory": "tech_savvy_vs_spirituality",
+          "pair_type": "complex_incompatible",
+          "similarity": 0.9227
+        },
+        {
+          "text_1": "girl: I love foraging for mushrooms but I really don't like Sunday family dinners",
+          "text_2": "boy: I could do without foraging for mushrooms and I adore Sunday family dinners",
+          "label": 0,
+          "category": "interests_and_values",
+          "subcategory": "outdoors_vs_family",
+          "pair_type": "complex_incompatible",
+          "similarity": 0.9226
+        },
+        {
+          "text_1": "girl: I get excited about tinkering with electronics and I'm not into composting",
+          "text_2": "boy: I don't enjoy tinkering with electronics and I'm deeply into composting",
+          "label": 0,
+          "category": "lifestyle_and_values",
+          "subcategory": "tech_savvy_vs_environment",
+          "pair_type": "complex_incompatible",
+          "similarity": 0.9219
+        },
+        {
+          "text_1": "boy: I love family traditions however I'm not into train journeys",
+          "text_2": "girl: I don't enjoy family traditions and I genuinely appreciate train journeys",
+          "label": 0,
+          "category": "values_and_interests",
+          "subcategory": "family_vs_travel",
+          "pair_type": "complex_incompatible",
+          "similarity": 0.9211
+        },
+        {
+          "text_1": "boy: I'm into biographies and I stay away from admitting mistakes",
+          "text_2": "girl: I'm not a fan of biographies and I thrive on admitting mistakes",
+          "label": 0,
+          "category": "interests_and_values",
+          "subcategory": "reading_vs_honesty",
+          "pair_type": "complex_incompatible",
+          "similarity": 0.9113
+        }
+      ],
+      "missed_matches": [
+        {
+          "text_1": "boy: I'm crazy about binge-watching tech reviews",
+          "text_2": "girl: I'm passionate about picnics in the park",
+          "label": 1,
+          "category": "lifestyle",
+          "subcategory": "tech_savvy_vs_relaxed",
+          "pair_type": "subtle_mismatch",
+          "similarity": 0.0991
+        },
+        {
+          "text_1": "girl: I value separate vacations sometimes",
+          "text_2": "boy: I get excited about saying what you mean",
+          "label": 1,
+          "category": "values",
+          "subcategory": "independence_vs_honesty",
+          "pair_type": "subtle_mismatch",
+          "similarity": 0.1075
+        },
+        {
+          "text_1": "girl: I'm drawn to counting macros",
+          "text_2": "boy: I find joy in cold plunges",
+          "label": 1,
+          "category": "lifestyle",
+          "subcategory": "health_conscious",
+          "pair_type": "compatible",
+          "similarity": 0.1133
+        },
+        {
+          "text_1": "boy: I'm into Sunday family dinners",
+          "text_2": "girl: I look forward to admitting mistakes",
+          "label": 1,
+          "category": "values",
+          "subcategory": "family_and_honesty",
+          "pair_type": "compatible",
+          "similarity": 0.1233
+        },
+        {
+          "text_1": "boy: I'm deeply into listening to podcasts alone",
+          "text_2": "girl: I treasure trail running",
+          "label": 1,
+          "category": "lifestyle",
+          "subcategory": "introverted_and_active",
+          "pair_type": "compatible",
+          "similarity": 0.126
+        },
+        {
+          "text_1": "boy: I love reading spiritual texts",
+          "text_2": "girl: I adore prioritizing family over work",
+          "label": 1,
+          "category": "values",
+          "subcategory": "spirituality_vs_family",
+          "pair_type": "subtle_mismatch",
+          "similarity": 0.1282
+        },
+        {
+          "text_1": "girl: I always make time for game nights with friends",
+          "text_2": "boy: I'm drawn to visiting historical sites",
+          "label": 1,
+          "category": "interests",
+          "subcategory": "gaming_and_arts",
+          "pair_type": "compatible",
+          "similarity": 0.1285
+        },
+        {
+          "text_1": "boy: I get excited about religious practices",
+          "text_2": "girl: I thrive on close family bonds",
+          "label": 1,
+          "category": "values",
+          "subcategory": "spirituality_vs_family",
+          "pair_type": "subtle_mismatch",
+          "similarity": 0.134
+        },
+        {
+          "text_1": "girl: I'm all about exploring different belief systems",
+          "text_2": "boy: I absolutely love reducing waste",
+          "label": 1,
+          "category": "values",
+          "subcategory": "spirituality_vs_environment",
+          "pair_type": "subtle_mismatch",
+          "similarity": 0.1341
+        },
+        {
+          "text_1": "girl: I love food markets",
+          "text_2": "boy: I find joy in indie bands",
+          "label": 1,
+          "category": "interests",
+          "subcategory": "food_vs_music",
+          "pair_type": "subtle_mismatch",
+          "similarity": 0.1367
+        }
+      ]
+    }
+  },
+  "train": {
+    "margin": -0.0857,
+    "effect_size": -0.3966,
+    "false_positive_rate": 0.4995,
+    "cluster_purity": 0.626,
+    "compatible_mean_similarity": 0.433,
+    "incompatible_mean_similarity": 0.5187,
+    "auc_roc": 0.3989,
+    "compatible_std": 0.2064,
+    "incompatible_std": 0.2255,
+    "n": 6000,
+    "n_compatible": 2997,
+    "n_incompatible": 3003,
+    "classification": {
+      "threshold": 0.5,
+      "accuracy": 0.3848,
+      "balanced_accuracy": 0.3847,
+      "precision": 0.3495,
+      "recall": 0.2689,
+      "specificity": 0.5005,
+      "f1": 0.304,
+      "confusion_matrix": {
+        "true_positive": 806,
+        "false_positive": 1500,
+        "true_negative": 1503,
+        "false_negative": 2191
+      },
+      "predicted_compatible_share": 0.3843
+    }
+  },
+  "chart_categories": {
+    "dealbreakers": -1.4382,
+    "values": -0.2708,
+    "lifestyle": 0.0355,
+    "interests": -0.2228
+  }
+}

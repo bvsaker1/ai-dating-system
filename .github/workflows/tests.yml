@@ -1,0 +1,58 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      include_slow:
+        description: "Also run the slow tests (downloads all-MiniLM-L6-v2, real 32-pair fine-tune)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MPLBACKEND: Agg  # charts render to PNG; no display on the runner
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: requirements.lock.txt
+
+      # CPU-only torch first: the default Linux wheel pulls several GB of CUDA libraries
+      # the tests never use. 2.14.0+cpu satisfies the lockfile's torch==2.14.0 pin.
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch==2.14.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.lock.txt
+
+      # No .env, dataset or OPENROUTER_API_KEY is needed: the tests write their own small
+      # dating-pair files to a temp folder, and the LLM judge and the encoder are faked.
+      # "not slow" skips the two tests that download the real sentence-transformers model.
+      - name: Run tests
+        if: ${{ !inputs.include_slow }}
+        run: pytest -m "not slow" -v
+
+      - name: Cache Hugging Face models
+        if: ${{ inputs.include_slow }}
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-all-MiniLM-L6-v2
+
+      - name: Run all tests (including slow)
+        if: ${{ inputs.include_slow }}
+        run: pytest -v

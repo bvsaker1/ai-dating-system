@@ -1,0 +1,182 @@
+2026-12-08 22:42:10 | INFO    | ======================================================================
+2026-12-08 22:42:10 | INFO    | TRAINING PHASE START 2026-12-08T22:42:10 (iteration 4)
+2026-12-08 22:42:10 | INFO    | Data-quality gate passed (data_quality_0.json)
+2026-12-08 22:42:10 | INFO    | Settings: EPOCHS=6 BATCH_SIZE=16 LEARNING_RATE=2e-05 WARMUP_RATIO=0 (loss: CosineSimilarityLoss; base sentence-transformers/all-MiniLM-L6-v2)
+2026-12-08 22:42:10 | INFO    | Adjustment from iteration 3: EPOCHS 2 → 6
+2026-12-08 22:42:11 | INFO    | Training on 6000 pairs from dating_pairs.jsonl (eval_pairs.jsonl is never used for training)
+2026-12-08 22:42:20 | INFO    |   step    25  epoch 0.07  loss 0.23854
+2026-12-08 22:42:23 | INFO    |   step    50  epoch 0.13  loss 0.23411
+2026-12-08 22:42:26 | INFO    |   step    75  epoch 0.20  loss 0.15556
+2026-12-08 22:42:29 | INFO    |   step   100  epoch 0.27  loss 0.28999
+2026-12-08 22:42:32 | INFO    |   step   125  epoch 0.33  loss 0.15726
+2026-12-08 22:42:35 | INFO    |   step   150  epoch 0.40  loss 0.12981
+2026-12-08 22:42:38 | INFO    |   step   175  epoch 0.47  loss 0.12535
+2026-12-08 22:42:41 | INFO    |   step   200  epoch 0.53  loss 0.09514
+2026-12-08 22:42:44 | INFO    |   step   225  epoch 0.60  loss 0.17012
+2026-12-08 22:42:47 | INFO    |   step   250  epoch 0.67  loss 0.19322
+2026-12-08 22:42:50 | INFO    |   step   275  epoch 0.73  loss 0.15744
+2026-12-08 22:42:53 | INFO    |   step   300  epoch 0.80  loss 0.11132
+2026-12-08 22:42:56 | INFO    |   step   325  epoch 0.87  loss 0.09014
+2026-12-08 22:42:59 | INFO    |   step   350  epoch 0.93  loss 0.09698
+2026-12-08 22:43:02 | INFO    |   step   375  epoch 1.00  loss 0.10981
+2026-12-08 22:43:02 | INFO    | Epoch 1 mean training loss 0.15719
+2026-12-08 22:43:05 | INFO    |   step   400  epoch 1.07  loss 0.08130
+2026-12-08 22:43:08 | INFO    |   step   425  epoch 1.13  loss 0.14278
+2026-12-08 22:43:10 | INFO    |   step   450  epoch 1.20  loss 0.08370
+2026-12-08 22:43:13 | INFO    |   step   475  epoch 1.27  loss 0.16261
+2026-12-08 22:43:16 | INFO    |   step   500  epoch 1.33  loss 0.08628
+2026-12-08 22:43:19 | INFO    |   step   525  epoch 1.40  loss 0.13572
+2026-12-08 22:43:22 | INFO    |   step   550  epoch 1.47  loss 0.06193
+2026-12-08 22:43:25 | INFO    |   step   575  epoch 1.53  loss 0.14506
+2026-12-08 22:43:28 | INFO    |   step   600  epoch 1.60  loss 0.10386
+2026-12-08 22:43:31 | INFO    |   step   625  epoch 1.67  loss 0.12178
+2026-12-08 22:43:34 | INFO    |   step   650  epoch 1.73  loss 0.11927
+2026-12-08 22:43:37 | INFO    |   step   675  epoch 1.80  loss 0.15207
+2026-12-08 22:43:40 | INFO    |   step   700  epoch 1.87  loss 0.13611
+2026-12-08 22:43:43 | INFO    |   step   725  epoch 1.93  loss 0.05654
+2026-12-08 22:43:46 | INFO    |   step   750  epoch 2.00  loss 0.15734
+2026-12-08 22:43:46 | INFO    | Epoch 2 mean training loss 0.11526 (-26.7% vs epoch 1)
+2026-12-08 22:43:49 | INFO    |   step   775  epoch 2.07  loss 0.10194
+2026-12-08 22:43:52 | INFO    |   step   800  epoch 2.13  loss 0.11290
+2026-12-08 22:43:55 | INFO    |   step   825  epoch 2.20  loss 0.08220
+2026-12-08 22:43:57 | INFO    |   step   850  epoch 2.27  loss 0.15438
+2026-12-08 22:44:00 | INFO    |   step   875  epoch 2.33  loss 0.12229
+2026-12-08 22:44:03 | INFO    |   step   900  epoch 2.40  loss 0.07970
+2026-12-08 22:44:06 | INFO    |   step   925  epoch 2.47  loss 0.05807
+2026-12-08 22:44:09 | INFO    |   step   950  epoch 2.53  loss 0.15061
+2026-12-08 22:44:12 | INFO    |   step   975  epoch 2.60  loss 0.09124
+2026-12-08 22:44:15 | INFO    |   step  1000  epoch 2.67  loss 0.10042
+2026-12-08 22:44:18 | INFO    |   step  1025  epoch 2.73  loss 0.23005
+2026-12-08 22:44:21 | INFO    |   step  1050  epoch 2.80  loss 0.03600
+2026-12-08 22:44:24 | INFO    |   step  1075  epoch 2.87  loss 0.05621
+2026-12-08 22:44:27 | INFO    |   step  1100  epoch 2.93  loss 0.13252
+2026-12-08 22:44:30 | INFO    |   step  1125  epoch 3.00  loss 0.12302
+2026-12-08 22:44:30 | INFO    | Epoch 3 mean training loss 0.10747 (-6.8% vs epoch 2)
+2026-12-08 22:44:33 | INFO    |   step  1150  epoch 3.07  loss 0.13606
+2026-12-08 22:44:36 | INFO    |   step  1175  epoch 3.13  loss 0.13376
+2026-12-08 22:44:39 | INFO    |   step  1200  epoch 3.20  loss 0.08927
+2026-12-08 22:44:42 | INFO    |   step  1225  epoch 3.27  loss 0.18642
+2026-12-08 22:44:45 | INFO    |   step  1250  epoch 3.33  loss 0.06965
+2026-12-08 22:44:47 | INFO    |   step  1275  epoch 3.40  loss 0.07510
+2026-12-08 22:44:50 | INFO    |   step  1300  epoch 3.47  loss 0.16258
+2026-12-08 22:44:53 | INFO    |   step  1325  epoch 3.53  loss 0.16879
+2026-12-08 22:44:56 | INFO    |   step  1350  epoch 3.60  loss 0.10146
+2026-12-08 22:44:59 | INFO    |   step  1375  epoch 3.67  loss 0.10391
+2026-12-08 22:45:02 | INFO    |   step  1400  epoch 3.73  loss 0.10457
+2026-12-08 22:45:05 | INFO    |   step  1425  epoch 3.80  loss 0.09024
+2026-12-08 22:45:08 | INFO    |   step  1450  epoch 3.87  loss 0.05689
+2026-12-08 22:45:11 | INFO    |   step  1475  epoch 3.93  loss 0.06121
+2026-12-08 22:45:14 | INFO    |   step  1500  epoch 4.00  loss 0.14867
+2026-12-08 22:45:14 | INFO    | Epoch 4 mean training loss 0.10125 (-5.8% vs epoch 3)
+2026-12-08 22:45:17 | INFO    |   step  1525  epoch 4.07  loss 0.17847
+2026-12-08 22:45:20 | INFO    |   step  1550  epoch 4.13  loss 0.13352
+2026-12-08 22:45:23 | INFO    |   step  1575  epoch 4.20  loss 0.04951
+2026-12-08 22:45:26 | INFO    |   step  1600  epoch 4.27  loss 0.09322
+2026-12-08 22:45:29 | INFO    |   step  1625  epoch 4.33  loss 0.12816
+2026-12-08 22:45:32 | INFO    |   step  1650  epoch 4.40  loss 0.16049
+2026-12-08 22:45:35 | INFO    |   step  1675  epoch 4.47  loss 0.02533
+2026-12-08 22:45:37 | INFO    |   step  1700  epoch 4.53  loss 0.07002
+2026-12-08 22:45:40 | INFO    |   step  1725  epoch 4.60  loss 0.08861
+2026-12-08 22:45:43 | INFO    |   step  1750  epoch 4.67  loss 0.09324
+2026-12-08 22:45:46 | INFO    |   step  1775  epoch 4.73  loss 0.09376
+2026-12-08 22:45:49 | INFO    |   step  1800  epoch 4.80  loss 0.12955
+2026-12-08 22:45:52 | INFO    |   step  1825  epoch 4.87  loss 0.13267
+2026-12-08 22:45:55 | INFO    |   step  1850  epoch 4.93  loss 0.09747
+2026-12-08 22:45:58 | INFO    |   step  1875  epoch 5.00  loss 0.08971
+2026-12-08 22:45:58 | INFO    | Epoch 5 mean training loss 0.09641 (-4.8% vs epoch 4)
+2026-12-08 22:46:01 | INFO    |   step  1900  epoch 5.07  loss 0.07514
+2026-12-08 22:46:04 | INFO    |   step  1925  epoch 5.13  loss 0.04510
+2026-12-08 22:46:07 | INFO    |   step  1950  epoch 5.20  loss 0.09631
+2026-12-08 22:46:10 | INFO    |   step  1975  epoch 5.27  loss 0.08438
+2026-12-08 22:46:13 | INFO    |   step  2000  epoch 5.33  loss 0.06669
+2026-12-08 22:46:16 | INFO    |   step  2025  epoch 5.40  loss 0.09890
+2026-12-08 22:46:19 | INFO    |   step  2050  epoch 5.47  loss 0.12668
+2026-12-08 22:46:22 | INFO    |   step  2075  epoch 5.53  loss 0.08124
+2026-12-08 22:46:25 | INFO    |   step  2100  epoch 5.60  loss 0.10700
+2026-12-08 22:46:27 | INFO    |   step  2125  epoch 5.67  loss 0.05853
+2026-12-08 22:46:30 | INFO    |   step  2150  epoch 5.73  loss 0.07078
+2026-12-08 22:46:33 | INFO    |   step  2175  epoch 5.80  loss 0.03606
+2026-12-08 22:46:36 | INFO    |   step  2200  epoch 5.87  loss 0.08694
+2026-12-08 22:46:39 | INFO    |   step  2225  epoch 5.93  loss 0.09387
+2026-12-08 22:46:42 | INFO    |   step  2250  epoch 6.00  loss 0.03033
+2026-12-08 22:46:42 | INFO    | Epoch 6 mean training loss 0.09251 (-4.0% vs epoch 5)
+2026-12-08 22:46:42 | INFO    | Training finished in 265.7s: 6 of 6 epochs, 2250 steps
+2026-12-08 22:46:42 | INFO    | Saved model to models/finetuned_4
+2026-12-08 22:46:49 | INFO    | Evaluated in 6.8s
+2026-12-08 22:46:49 | INFO    | ----------------------------------------------------------------------
+2026-12-08 22:46:49 | INFO    | FINE-TUNED METRICS (iteration 4) (eval n=1469; train n=6000 for reference)
+2026-12-08 22:46:49 | INFO    |   metric                              eval  eval 95% CI              train
+2026-12-08 22:46:49 | INFO    |   margin                            0.5622  [0.5329, 0.5886]        0.6371
+2026-12-08 22:46:49 | INFO    |   effect_size                       2.1583  [1.9850, 2.3296]        2.7857
+2026-12-08 22:46:49 | INFO    |   false_positive_rate               0.2132  [0.1842, 0.2434]        0.1575
+2026-12-08 22:46:49 | INFO    |   cluster_purity                    0.8264                          0.8700
+2026-12-08 22:46:49 | INFO    |   compatible_mean_similarity        0.7530                          0.7796
+2026-12-08 22:46:49 | INFO    |   incompatible_mean_similarity      0.1908                          0.1425
+2026-12-08 22:46:49 | INFO    |   auc_roc                           0.9141  [0.8986, 0.9275]        0.9549
+2026-12-08 22:46:49 | INFO    |   at threshold 0.50: accuracy 0.8353, balanced accuracy 0.8370, precision 0.7952, recall 0.8872, F1 0.8387
+2026-12-08 22:46:49 | INFO    |   confusion matrix: {'true_positive': 629, 'false_positive': 162, 'true_negative': 598, 'false_negative': 80}; predicted compatible share 0.5385
+2026-12-08 22:46:49 | INFO    |   Mann-Whitney U (compatible > incompatible): p = 2.33e-166
+2026-12-08 22:46:49 | INFO    | By category (eval):
+2026-12-08 22:46:49 | INFO    |   interests                    n= 278  d=  2.325  FPR= 0.295
+2026-12-08 22:46:49 | INFO    |   lifestyle                    n= 268  d=  2.015  FPR= 0.342
+2026-12-08 22:46:49 | INFO    |   values                       n= 267  d=  1.445  FPR= 0.445
+2026-12-08 22:46:49 | INFO    |   dealbreakers                 n= 215  d=  4.476  FPR= 0.000 vs all compatible pairs
+2026-12-08 22:46:49 | INFO    |   interests_and_values         n= 181  d=  1.163  FPR= 0.403
+2026-12-08 22:46:49 | INFO    |   interests_and_lifestyle      n= 129  d=  1.207  FPR= 0.063
+2026-12-08 22:46:49 | INFO    |   values_and_interests         n=  31  d= 19.325  FPR= 0.000
+2026-12-08 22:46:49 | INFO    |   values_and_lifestyle         n=  29  d=  5.238  FPR= 0.000 [small]
+2026-12-08 22:46:49 | INFO    |   dealbreakers_and_interests   n=  25  d=  0.253  FPR= 0.417 [small]
+2026-12-08 22:46:49 | INFO    |   lifestyle_and_interests      n=  24  d= 24.719  FPR= 0.000 [small]
+2026-12-08 22:46:49 | INFO    |   lifestyle_and_values         n=  22  d= 20.744  FPR= 0.000 [small]
+2026-12-08 22:46:49 | INFO    | By pair type (eval):
+2026-12-08 22:46:49 | INFO    |   compatible                 n= 315  mean sim=0.788 FPR=1.000 missed=0.059
+2026-12-08 22:46:49 | INFO    |   subtle_mismatch            n= 280  mean sim=0.702 FPR=0.917 missed=0.013
+2026-12-08 22:46:49 | INFO    |   dealbreaker                n= 215  mean sim=-0.035 FPR=0.000
+2026-12-08 22:46:49 | INFO    |   incompatible               n= 210  mean sim=0.009 FPR=0.019
+2026-12-08 22:46:49 | INFO    |   llm_judged_compatible      n= 151  mean sim=0.607 missed=0.397
+2026-12-08 22:46:49 | INFO    |   llm_judged_incompatible    n= 148  mean sim=0.414 FPR=0.264
+2026-12-08 22:46:49 | INFO    |   complex_compatible         n=  92  mean sim=0.950 missed=0.000
+2026-12-08 22:46:49 | INFO    |   complex_incompatible       n=  58  mean sim=-0.010 FPR=0.000
+2026-12-08 22:46:49 | INFO    | Worst false positives (incompatible, high similarity):
+2026-12-08 22:46:49 | INFO    |   0.977  girl: On any given weekend you'll find me enjoying meditation or writing stories | boy: On any given weekend you'll find me enjoying cycling or creative problem solving  [subtle_mismatch]
+2026-12-08 22:46:49 | INFO    |   0.964  girl: I can't deal with family time. I'm not a fan of following AI developments just as much | boy: I have zero interest in extended family more than anything. But I don't enjoy coding for fun as well  [compatible]
+2026-12-08 22:46:49 | INFO    |   0.953  boy: I don't enjoy building a family together | girl: I can't stand prioritizing family over work  [compatible]
+2026-12-08 22:46:49 | INFO    |   0.947  girl: I dislike close family bonds | boy: I despise close family bonds  [compatible]
+2026-12-08 22:46:49 | INFO    |   0.936  boy: I'm turned off by saying what you mean | girl: I'm not a fan of saying what you mean  [compatible]
+2026-12-08 22:46:49 | INFO    | Worst missed matches (compatible, low similarity):
+2026-12-08 22:46:49 | INFO    |   0.014  boy: I get excited about outdoor adventures on weekends and I am crazy about mindfulness | girl: I am crazy about surfing and I value spiritual growth  [llm_judged_compatible]
+2026-12-08 22:46:49 | INFO    |   0.132  boy: I treasure puzzle games and I am passionate about volunteer tourism but I can't stand chronic lateness | girl: I find joy in self-help books but I am crazy about mountain getaways and I would never date someone into constant complaining  [llm_judged_compatible]
+2026-12-08 22:46:49 | INFO    |   0.142  girl: I always make time for blues on weekends and I really enjoy mindfulness | boy: I have zero interest in fishing and I get excited about spiritual growth  [llm_judged_compatible]
+2026-12-08 22:46:49 | INFO    |   0.156  boy: I adore nightlife and my pets are my world | girl: I have zero interest in Netflix marathons and I value animals  [llm_judged_compatible]
+2026-12-08 22:46:49 | INFO    |   0.181  boy: I really enjoy hip-hop on weekends and I adore mindfulness | girl: I stay away from playing guitar and I really enjoy spiritual growth  [llm_judged_compatible]
+2026-12-08 22:46:49 | INFO    | ----------------------------------------------------------------------
+2026-12-08 22:46:49 | INFO    | SIDE BY SIDE (eval)
+2026-12-08 22:46:49 | INFO    |   metric                            baseline   iteration 2   iteration 4    Δ baseline        target
+2026-12-08 22:46:49 | INFO    |   margin                             -0.0788        0.5740        0.5622       +0.6410      ≥ 0.05 ✓
+2026-12-08 22:46:49 | INFO    |   effect_size                        -0.3640        2.1771        2.1583       +2.5223       ≥ 0.5 ✓
+2026-12-08 22:46:49 | INFO    |   false_positive_rate                 0.4803        0.2289        0.2132       -0.2671      ≤ 0.35 ✓
+2026-12-08 22:46:49 | INFO    |   cluster_purity                      0.5990        0.8325        0.8264       +0.2274      ≥ 0.65 ✓
+2026-12-08 22:46:49 | INFO    |   compatible_mean_similarity          0.4350        0.7704        0.7530       +0.3180              
+2026-12-08 22:46:49 | INFO    |   incompatible_mean_similarity        0.5137        0.1964        0.1908       -0.3229              
+2026-12-08 22:46:49 | INFO    |   auc_roc                             0.4008        0.9148        0.9141       +0.5133              
+2026-12-08 22:46:49 | INFO    | Keep? No: Cohen's d not higher than iteration 2
+2026-12-08 22:46:49 | INFO    | Next iteration: [targets_met] All targets met and no rule fired. Optionally run a comparison iteration (e.g. EPOCHS=4 or WARMUP_RATIO=0.1) so the final settings are backed by a logged comparison.
+2026-12-08 22:46:49 | INFO    | Wrote reports/metrics_4.json
+2026-12-08 22:46:49 | INFO    | Wrote reports/similarities_4.csv
+2026-12-08 22:46:49 | INFO    | Wrote data/embeddings/embeddings_4.npz
+2026-12-08 22:46:49 | INFO    | Wrote logs/iteration_log.md
+2026-12-08 22:46:49 | INFO    | TRAINING PHASE END 2026-12-08T22:46:49 (279.0s)
+2026-12-08 22:47:04 | INFO    | Charts: baseline (iteration 1) vs fine-tuned (iteration 2)
+2026-12-08 22:47:14 | INFO    | Wrote reports/charts/similarity_distributions.png
+2026-12-08 22:47:14 | INFO    | Wrote reports/charts/umap_projections.png
+2026-12-08 22:47:14 | INFO    | Wrote reports/charts/category_effect_sizes.png
+2026-12-08 22:47:14 | INFO    | Wrote reports/charts/roc_curves.png
+2026-12-08 22:47:14 | INFO    | Wrote reports/charts/training_loss.png
+2026-12-08 22:47:14 | INFO    | Wrote reports/charts/improvement_delta.png
+2026-12-10 17:29:36 | INFO    | Charts: baseline (iteration 1) vs fine-tuned (iteration 2)
+2026-12-10 17:29:46 | INFO    | Wrote reports/charts/similarity_distributions.png
+2026-12-10 17:29:46 | INFO    | Wrote reports/charts/umap_projections.png
+2026-12-10 17:29:46 | INFO    | Wrote reports/charts/category_effect_sizes.png
+2026-12-10 17:29:46 | INFO    | Wrote reports/charts/roc_curves.png
+2026-12-10 17:29:46 | INFO    | Wrote reports/charts/training_loss.png
+2026-12-10 17:29:46 | INFO    | Wrote reports/charts/improvement_delta.png

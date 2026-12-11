@@ -1,0 +1,57 @@
+2026-12-07 19:52:46 | INFO    | ======================================================================
+2026-12-07 19:52:46 | INFO    | BASELINE PHASE START 2026-12-07T19:52:46 (iteration 1)
+2026-12-07 19:52:46 | INFO    | Data-quality gate passed (data_quality_0.json)
+2026-12-07 19:52:47 | INFO    | Loaded 6000 train + 1469 eval pairs
+2026-12-07 19:52:54 | INFO    | Model sentence-transformers/all-MiniLM-L6-v2 (revision 1110a243fdf4706b3f48f1d95db1a4f5529b4d41) on mps:0, 384 dimensions, loaded in 6.9s
+2026-12-07 19:53:00 | INFO    | Encoded 2863 eval + 10739 train distinct statements in 5.8s
+2026-12-07 19:53:01 | INFO    | ----------------------------------------------------------------------
+2026-12-07 19:53:01 | INFO    | BASELINE METRICS (eval n=1469; train n=6000 for reference)
+2026-12-07 19:53:01 | INFO    |   metric                              eval  eval 95% CI              train
+2026-12-07 19:53:01 | INFO    |   margin                           -0.0788  [-0.1010, -0.0573]     -0.0857
+2026-12-07 19:53:01 | INFO    |   effect_size                      -0.3640  [-0.4749, -0.2640]     -0.3966
+2026-12-07 19:53:01 | INFO    |   false_positive_rate               0.4803  [0.4460, 0.5145]        0.4995
+2026-12-07 19:53:01 | INFO    |   cluster_purity                    0.5990                          0.6260
+2026-12-07 19:53:01 | INFO    |   compatible_mean_similarity        0.4350                          0.4330
+2026-12-07 19:53:01 | INFO    |   incompatible_mean_similarity      0.5137                          0.5187
+2026-12-07 19:53:01 | INFO    |   auc_roc                           0.4008  [0.3715, 0.4295]        0.3989
+2026-12-07 19:53:01 | INFO    |   at threshold 0.50: accuracy 0.4050, balanced accuracy 0.4009, precision 0.354, recall 0.2821, F1 0.314
+2026-12-07 19:53:01 | INFO    |   confusion matrix: {'true_positive': 200, 'false_positive': 365, 'true_negative': 395, 'false_negative': 509}; predicted compatible share 0.3846
+2026-12-07 19:53:01 | INFO    |   Mann-Whitney U (compatible > incompatible): p = 1
+2026-12-07 19:53:01 | INFO    | By category (eval):
+2026-12-07 19:53:01 | INFO    |   interests                    n= 278  d= -0.223  FPR= 0.133
+2026-12-07 19:53:01 | INFO    |   lifestyle                    n= 268  d=  0.035  FPR= 0.133
+2026-12-07 19:53:01 | INFO    |   values                       n= 267  d= -0.271  FPR= 0.160
+2026-12-07 19:53:01 | INFO    |   dealbreakers                 n= 215  d= -1.438  FPR= 0.991 vs all compatible pairs
+2026-12-07 19:53:01 | INFO    |   interests_and_values         n= 181  d= -0.138  FPR= 0.478
+2026-12-07 19:53:01 | INFO    |   interests_and_lifestyle      n= 129  d=  0.867  FPR= 0.367
+2026-12-07 19:53:01 | INFO    |   values_and_interests         n=  31  d= -0.438  FPR= 1.000
+2026-12-07 19:53:01 | INFO    |   values_and_lifestyle         n=  29  d= -0.056  FPR= 0.818 [small]
+2026-12-07 19:53:01 | INFO    |   dealbreakers_and_interests   n=  25  d=  0.400  FPR= 0.083 [small]
+2026-12-07 19:53:01 | INFO    |   lifestyle_and_interests      n=  24  d=  0.268  FPR= 1.000 [small]
+2026-12-07 19:53:01 | INFO    |   lifestyle_and_values         n=  22  d= -0.483  FPR= 1.000 [small]
+2026-12-07 19:53:01 | INFO    | By pair type (eval):
+2026-12-07 19:53:01 | INFO    |   compatible                 n= 315  mean sim=0.376 FPR=0.625 missed=0.857
+2026-12-07 19:53:01 | INFO    |   subtle_mismatch            n= 280  mean sim=0.283 FPR=0.025 missed=0.969
+2026-12-07 19:53:01 | INFO    |   dealbreaker                n= 215  mean sim=0.707 FPR=0.991
+2026-12-07 19:53:01 | INFO    |   incompatible               n= 210  mean sim=0.405 FPR=0.191
+2026-12-07 19:53:01 | INFO    |   llm_judged_compatible      n= 151  mean sim=0.460 missed=0.609
+2026-12-07 19:53:01 | INFO    |   llm_judged_incompatible    n= 148  mean sim=0.434 FPR=0.311
+2026-12-07 19:53:01 | INFO    |   complex_compatible         n=  92  mean sim=0.864 missed=0.000
+2026-12-07 19:53:01 | INFO    |   complex_incompatible       n=  58  mean sim=0.878 FPR=1.000
+2026-12-07 19:53:01 | INFO    | Worst false positives (incompatible, high similarity):
+2026-12-07 19:53:01 | INFO    |   0.950  girl: I'm deeply into digital art however I'm not a fan of music festivals | boy: I'm not a fan of digital art and I'm into music festivals  [complex_incompatible]
+2026-12-07 19:53:01 | INFO    |   0.949  girl: I'm crazy about exploring tide pools but I hate family traditions | boy: I don't enjoy exploring tide pools and I love family traditions  [complex_incompatible]
+2026-12-07 19:53:01 | INFO    |   0.938  girl: I'm all about meal prepping however I have zero interest in volunteer tourism | boy: I have zero interest in meal prepping and I live for volunteer tourism  [complex_incompatible]
+2026-12-07 19:53:01 | INFO    |   0.938  girl: I get excited about being straightforward however I'm not a fan of meal prepping | boy: I really don't like being straightforward and I get excited about meal prepping  [complex_incompatible]
+2026-12-07 19:53:01 | INFO    |   0.937  girl: I always make time for binge-watching tech reviews and I have zero interest in horseback riding | boy: I stay away from binge-watching tech reviews and I'm deeply into horseback riding  [complex_incompatible]
+2026-12-07 19:53:01 | INFO    | Worst missed matches (compatible, low similarity):
+2026-12-07 19:53:01 | INFO    |   0.099  boy: I'm crazy about binge-watching tech reviews | girl: I'm passionate about picnics in the park  [subtle_mismatch]
+2026-12-07 19:53:01 | INFO    |   0.107  girl: I value separate vacations sometimes | boy: I get excited about saying what you mean  [subtle_mismatch]
+2026-12-07 19:53:01 | INFO    |   0.113  girl: I'm drawn to counting macros | boy: I find joy in cold plunges  [compatible]
+2026-12-07 19:53:01 | INFO    |   0.123  boy: I'm into Sunday family dinners | girl: I look forward to admitting mistakes  [compatible]
+2026-12-07 19:53:01 | INFO    |   0.126  boy: I'm deeply into listening to podcasts alone | girl: I treasure trail running  [compatible]
+2026-12-07 19:53:01 | INFO    | Wrote reports/base_metrics.json
+2026-12-07 19:53:01 | INFO    | Wrote reports/similarities_1.csv
+2026-12-07 19:53:01 | INFO    | Wrote data/embeddings/embeddings_1.npz
+2026-12-07 19:53:01 | INFO    | Wrote logs/iteration_log.md
+2026-12-07 19:53:01 | INFO    | BASELINE PHASE END 2026-12-07T19:53:01 (15.5s)

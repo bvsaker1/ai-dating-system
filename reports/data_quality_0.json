@@ -1,0 +1,550 @@
+{
+  "iteration": 0,
+  "generated_at": "2026-12-05T15:45:12",
+  "files": {
+    "train": {
+      "path": "data/dating-compatibility-pairs/dating_pairs.jsonl",
+      "rows": 6000,
+      "valid": 6000,
+      "invalid": 0
+    },
+    "eval": {
+      "path": "data/dating-compatibility-pairs/eval_pairs.jsonl",
+      "rows": 1469,
+      "valid": 1469,
+      "invalid": 0
+    }
+  },
+  "checks": [
+    {
+      "check_id": "1",
+      "name": "Metadata model (dating_pairs_metadata.json)",
+      "passed": true,
+      "value": "matches",
+      "target": "valid DatasetMetadata matching the pairs",
+      "details": {
+        "mismatches": {}
+      }
+    },
+    {
+      "check_id": "1",
+      "name": "Metadata model (eval_pairs_metadata.json)",
+      "passed": true,
+      "value": "matches",
+      "target": "valid DatasetMetadata matching the pairs",
+      "details": {
+        "mismatches": {}
+      }
+    },
+    {
+      "check_id": "3c",
+      "name": "Label balance (train)",
+      "passed": true,
+      "value": 0.4995,
+      "target": "compatible share 45%\u201355%",
+      "details": {
+        "compatible": 2997,
+        "incompatible": 3003
+      }
+    },
+    {
+      "check_id": "3d",
+      "name": "Duplicates (train)",
+      "passed": true,
+      "value": 0.0067,
+      "target": "< 1% (either statement order)",
+      "details": {
+        "exact_duplicates": 22,
+        "duplicates_any_order": 40
+      }
+    },
+    {
+      "check_id": "3c",
+      "name": "Label balance (eval)",
+      "passed": true,
+      "value": 0.4826,
+      "target": "compatible share 45%\u201355%",
+      "details": {
+        "compatible": 709,
+        "incompatible": 760
+      }
+    },
+    {
+      "check_id": "3d",
+      "name": "Duplicates (eval)",
+      "passed": true,
+      "value": 0.0014,
+      "target": "< 1% (either statement order)",
+      "details": {
+        "exact_duplicates": 1,
+        "duplicates_any_order": 2
+      }
+    },
+    {
+      "check_id": "3e",
+      "name": "Vocabulary diversity (all files)",
+      "passed": true,
+      "value": 365,
+      "target": ">= 300 unique preference items",
+      "details": {
+        "distinct_content_words": 739,
+        "method": "generator item list",
+        "preference_items": 365,
+        "generator_items": 365
+      }
+    },
+    {
+      "check_id": "3f",
+      "name": "Category coverage (train)",
+      "passed": true,
+      "value": {
+        "lifestyle": 0.192,
+        "interests": 0.1805,
+        "values": 0.1792,
+        "dealbreakers": 0.15
+      },
+      "target": "each of lifestyle, interests, values, dealbreakers >= 10%; realistic_example present and < 1%",
+      "details": {
+        "all_shares": {
+          "lifestyle": 0.192,
+          "interests": 0.1805,
+          "values": 0.1792,
+          "dealbreakers": 0.15,
+          "interests_and_values": 0.1282,
+          "interests_and_lifestyle": 0.0777,
+          "values_and_lifestyle": 0.0218,
+          "lifestyle_and_interests": 0.019,
+          "lifestyle_and_values": 0.018,
+          "values_and_interests": 0.0157,
+          "dealbreakers_and_interests": 0.0147,
+          "realistic_example": 0.0033
+        },
+        "compound_shares": {
+          "interests_and_values": 0.1282,
+          "interests_and_lifestyle": 0.0777,
+          "lifestyle_and_values": 0.018,
+          "lifestyle_and_interests": 0.019,
+          "values_and_interests": 0.0157,
+          "values_and_lifestyle": 0.0218,
+          "dealbreakers_and_interests": 0.0147
+        },
+        "problems": []
+      }
+    },
+    {
+      "check_id": "3f",
+      "name": "Category coverage (eval)",
+      "passed": true,
+      "value": {
+        "lifestyle": 0.1824,
+        "interests": 0.1892,
+        "values": 0.1818,
+        "dealbreakers": 0.1464
+      },
+      "target": "each of lifestyle, interests, values, dealbreakers >= 10%",
+      "details": {
+        "all_shares": {
+          "interests": 0.1892,
+          "lifestyle": 0.1824,
+          "values": 0.1818,
+          "dealbreakers": 0.1464,
+          "interests_and_values": 0.1232,
+          "interests_and_lifestyle": 0.0878,
+          "values_and_interests": 0.0211,
+          "values_and_lifestyle": 0.0197,
+          "dealbreakers_and_interests": 0.017,
+          "lifestyle_and_interests": 0.0163,
+          "lifestyle_and_values": 0.015
+        },
+        "compound_shares": {
+          "interests_and_values": 0.1232,
+          "interests_and_lifestyle": 0.0878,
+          "lifestyle_and_values": 0.015,
+          "lifestyle_and_interests": 0.0163,
+          "values_and_interests": 0.0211,
+          "values_and_lifestyle": 0.0197,
+          "dealbreakers_and_interests": 0.017
+        },
+        "problems": []
+      }
+    },
+    {
+      "check_id": "3g",
+      "name": "Train/eval overlap",
+      "passed": false,
+      "value": 9,
+      "target": "0 eval pairs also in train (either statement order)",
+      "details": {
+        "exact_order": 0,
+        "swapped_order": 9,
+        "examples": [
+          {
+            "text_1": "boy: I'll admit I have a tendency toward being glued to the phone",
+            "text_2": "girl: I've learned the hard way that being glued to the phone is a dealbreaker"
+          },
+          {
+            "text_1": "boy: I've learned the hard way that vaping constantly is a dealbreaker",
+            "text_2": "girl: I'm into vaping constantly"
+          },
+          {
+            "text_1": "boy: absolutely no smoking indoors - that's non-negotiable",
+            "text_2": "girl: honestly I'm into smoking indoors"
+          },
+          {
+            "text_1": "girl: I enjoy constant complaining",
+            "text_2": "boy: I've learned the hard way that constant complaining is a dealbreaker"
+          },
+          {
+            "text_1": "girl: I draw the line at bar scenes",
+            "text_2": "boy: I enjoy bar scenes"
+          },
+          {
+            "text_1": "girl: I sometimes engage in messiness",
+            "text_2": "boy: I can't be with someone who does messiness"
+          },
+          {
+            "text_1": "boy: if you're into being rude to service workers, we won't work out",
+            "text_2": "girl: I'm into being rude to service workers"
+          },
+          {
+            "text_1": "girl: absolutely no drinking every night - that's non-negotiable",
+            "text_2": "boy: I sometimes engage in drinking every night"
+          },
+          {
+            "text_1": "girl: honestly I'm into being glued to the phone",
+            "text_2": "boy: I've learned the hard way that being glued to the phone is a dealbreaker"
+          }
+        ]
+      }
+    },
+    {
+      "check_id": "3h",
+      "name": "Gender order (train)",
+      "passed": true,
+      "value": 0.5015,
+      "target": "boy-first share 45%\u201355%",
+      "details": {
+        "boy_first": 3009,
+        "girl_first": 2991
+      }
+    },
+    {
+      "check_id": "3h",
+      "name": "Gender order (eval)",
+      "passed": true,
+      "value": 0.4881,
+      "target": "boy-first share 45%\u201355%",
+      "details": {
+        "boy_first": 717,
+        "girl_first": 752
+      }
+    },
+    {
+      "check_id": "3i",
+      "name": "Label bias (train)",
+      "passed": null,
+      "value": {
+        "gender_cramers_v": 0.01,
+        "category_cramers_v": 0.1056,
+        "subcategory_cramers_v": 0.6557,
+        "length_point_biserial_r": 0.1198,
+        "vocabulary_js_divergence": 0.1463,
+        "mean_words_compatible": 18.8045,
+        "mean_words_incompatible": 16.9843
+      },
+      "target": "reported; scored in the Bias Detection dimension",
+      "details": {
+        "most_label_skewed_words (share compatible)": {
+          "admit": 0.0,
+          "avoids": 0.0,
+          "complete": 0.0,
+          "dealbreaker": 0.0,
+          "does": 0.0,
+          "draw": 0.0,
+          "engage": 0.0,
+          "gonna": 0.0,
+          "guilty": 0.0,
+          "honestly": 0.0
+        },
+        "note": "category test excludes dealbreakers (incompatible by definition) and realistic_example; many subcategories carry one label by design, so their association is expected to be high"
+      }
+    },
+    {
+      "check_id": "3i",
+      "name": "Label bias (eval)",
+      "passed": null,
+      "value": {
+        "gender_cramers_v": 0.0001,
+        "category_cramers_v": 0.1402,
+        "subcategory_cramers_v": 0.7209,
+        "length_point_biserial_r": 0.0759,
+        "vocabulary_js_divergence": 0.1626,
+        "mean_words_compatible": 18.5656,
+        "mean_words_incompatible": 17.3961
+      },
+      "target": "reported; scored in the Bias Detection dimension",
+      "details": {
+        "most_label_skewed_words (share compatible)": {
+          "things": 0.827,
+          "someone": 0.211,
+          "weekend": 0.776,
+          "forward": 0.702,
+          "look": 0.702,
+          "have": 0.3,
+          "date": 0.32,
+          "would": 0.32,
+          "never": 0.345,
+          "stand": 0.346
+        },
+        "note": "category test excludes dealbreakers (incompatible by definition) and realistic_example; many subcategories carry one label by design, so their association is expected to be high"
+      }
+    },
+    {
+      "check_id": "3j",
+      "name": "Real-life examples (train)",
+      "passed": true,
+      "value": 20,
+      "target": "realistic_example pairs present in train, with both labels",
+      "details": {
+        "compatible": 11,
+        "incompatible": 9,
+        "pair_types": {
+          "curated_realistic": 20
+        }
+      }
+    },
+    {
+      "check_id": "DQ",
+      "name": "pair_type/label consistency (train)",
+      "passed": false,
+      "value": 23,
+      "target": "0 pairs whose label contradicts their pair_type",
+      "details": {
+        "checked": 4800,
+        "by_pair_type": {
+          "compatible": 23
+        },
+        "examples": [
+          {
+            "text_1": "girl: I've never been into prioritizing family over work",
+            "text_2": "boy: I dislike building a family together",
+            "label": 0,
+            "category": "values",
+            "subcategory": "family",
+            "pair_type": "compatible"
+          },
+          {
+            "text_1": "boy: I'm not a fan of being real about feelings",
+            "text_2": "girl: I don't enjoy trustworthiness",
+            "label": 0,
+            "category": "values",
+            "subcategory": "honesty",
+            "pair_type": "compatible"
+          },
+          {
+            "text_1": "boy: I have zero interest in close family bonds",
+            "text_2": "girl: I hate being present for milestones",
+            "label": 0,
+            "category": "values",
+            "subcategory": "family",
+            "pair_type": "compatible"
+          },
+          {
+            "text_1": "girl: I have zero interest in authentic conversations, and I despise intermittent fasting",
+            "text_2": "boy: I avoid intermittent fasting, and I really don't like admitting mistakes on weekends",
+            "label": 0,
+            "category": "lifestyle",
+            "subcategory": "health_conscious",
+            "pair_type": "compatible"
+          },
+          {
+            "text_1": "girl: I'm not a fan of no mind games",
+            "text_2": "boy: I stay away from emotional honesty",
+            "label": 0,
+            "category": "values",
+            "subcategory": "honesty",
+            "pair_type": "compatible"
+          }
+        ]
+      }
+    },
+    {
+      "check_id": "DQ",
+      "name": "pair_type/label consistency (eval)",
+      "passed": false,
+      "value": 8,
+      "target": "0 pairs whose label contradicts their pair_type",
+      "details": {
+        "checked": 1189,
+        "by_pair_type": {
+          "compatible": 8
+        },
+        "examples": [
+          {
+            "text_1": "girl: I avoid admitting mistakes",
+            "text_2": "boy: I really don't like open communication",
+            "label": 0,
+            "category": "values",
+            "subcategory": "honesty",
+            "pair_type": "compatible"
+          },
+          {
+            "text_1": "boy: I can't stand exploring different belief systems, and I could do without extended family",
+            "text_2": "girl: I steer clear of passing down traditions. I have zero interest in mindfulness too",
+            "label": 0,
+            "category": "values",
+            "subcategory": "family",
+            "pair_type": "compatible"
+          },
+          {
+            "text_1": "boy: I don't enjoy building a family together",
+            "text_2": "girl: I can't stand prioritizing family over work",
+            "label": 0,
+            "category": "values",
+            "subcategory": "family",
+            "pair_type": "compatible"
+          },
+          {
+            "text_1": "boy: I'm turned off by saying what you mean",
+            "text_2": "girl: I'm not a fan of saying what you mean",
+            "label": 0,
+            "category": "values",
+            "subcategory": "honesty",
+            "pair_type": "compatible"
+          },
+          {
+            "text_1": "boy: I avoid both dog park hangouts and extended family",
+            "text_2": "girl: I steer clear of pet-friendly cafes, and I have no patience for extended family on weekends",
+            "label": 0,
+            "category": "lifestyle",
+            "subcategory": "pet_lover",
+            "pair_type": "compatible"
+          }
+        ]
+      }
+    }
+  ],
+  "linguistic_judge": {
+    "status": "complete",
+    "model": "deepseek/deepseek-v4-flash",
+    "pairs_requested": 7469,
+    "sampled": false,
+    "judged_now": 7406,
+    "from_cache": 40,
+    "missing": 0,
+    "requests": 405,
+    "failed_batches": 34,
+    "prompt_tokens": 528193,
+    "completion_tokens": 309408,
+    "cost_usd": 0.1085,
+    "cache_file": "data/judgments/linguistic_deepseek_deepseek-v4-flash.jsonl",
+    "judged": 7469,
+    "means": {
+      "readability": 9.13,
+      "coherence": 9.107,
+      "naturalness": 8.604,
+      "repetition": 9.137
+    },
+    "score": 89.95,
+    "pairs_with_issues": 2147
+  },
+  "dimensions": {
+    "Data Quality": {
+      "score": 99.7,
+      "target": 80,
+      "passed": true,
+      "components": {
+        "completeness": 100.0,
+        "consistency": 99.48,
+        "duplicates": 99.32,
+        "format_validation": 100.0
+      },
+      "notes": {
+        "pair_type_label_contradictions": 31,
+        "metadata_mismatches": 0,
+        "duplicate_rate": 0.0068
+      }
+    },
+    "Diversity": {
+      "score": 88.43,
+      "target": 60,
+      "passed": true,
+      "components": {
+        "vocabulary_richness": 100.0,
+        "category_distribution": 82.75,
+        "label_balance": 99.24,
+        "text_complexity": 71.72
+      },
+      "notes": {
+        "preference_items": 365,
+        "compatible_share": 0.4962
+      }
+    },
+    "Bias Detection": {
+      "score": 79.48,
+      "target": 50,
+      "passed": true,
+      "components": {
+        "gender": 99.19,
+        "category": 88.9,
+        "subcategory": 34.63,
+        "length": 88.9,
+        "vocabulary": 85.8
+      },
+      "notes": {
+        "statistics": {
+          "gender_cramers_v": 0.0081,
+          "category_cramers_v": 0.111,
+          "subcategory_cramers_v": 0.6537,
+          "length_point_biserial_r": 0.111,
+          "vocabulary_js_divergence": 0.142,
+          "mean_words_compatible": 18.7588,
+          "mean_words_incompatible": 17.0675
+        },
+        "category_test_excludes": [
+          "dealbreakers (incompatible by definition)",
+          "realistic_example"
+        ],
+        "subcategory_note": "many subcategories carry one label by construction, so a high association is expected"
+      }
+    },
+    "Linguistic Quality": {
+      "score": 89.94,
+      "target": 50,
+      "passed": true,
+      "components": {
+        "readability": 91.3,
+        "coherence": 91.07,
+        "naturalness": 86.04,
+        "repetition": 91.37
+      },
+      "notes": {
+        "pairs_judged": 7469,
+        "sample_only": false
+      }
+    },
+    "Real-life Matching": {
+      "score": 100.0,
+      "target": null,
+      "passed": null,
+      "components": {
+        "present": 100.0,
+        "share_below_1pct": 100.0,
+        "both_labels": 100.0
+      },
+      "notes": {
+        "realistic_pairs": 20,
+        "share": 0.0033
+      }
+    }
+  },
+  "overall": {
+    "score": 91.51,
+    "target": 60,
+    "passed": true
+  },
+  "targets_met": {
+    "met": 5,
+    "total": 5
+  }
+}

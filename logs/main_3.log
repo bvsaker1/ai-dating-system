@@ -1,0 +1,105 @@
+2026-12-08 22:39:27 | INFO    | ======================================================================
+2026-12-08 22:39:27 | INFO    | TRAINING PHASE START 2026-12-08T22:39:27 (iteration 3)
+2026-12-08 22:39:27 | INFO    | Data-quality gate passed (data_quality_0.json)
+2026-12-08 22:39:27 | INFO    | Settings: EPOCHS=2 BATCH_SIZE=16 LEARNING_RATE=2e-05 WARMUP_RATIO=0 (loss: CosineSimilarityLoss; base sentence-transformers/all-MiniLM-L6-v2)
+2026-12-08 22:39:27 | INFO    | Adjustment from iteration 2: EPOCHS 4 → 2
+2026-12-08 22:39:28 | INFO    | Training on 6000 pairs from dating_pairs.jsonl (eval_pairs.jsonl is never used for training)
+2026-12-08 22:39:38 | INFO    |   step    25  epoch 0.07  loss 0.23903
+2026-12-08 22:39:41 | INFO    |   step    50  epoch 0.13  loss 0.23495
+2026-12-08 22:39:44 | INFO    |   step    75  epoch 0.20  loss 0.15756
+2026-12-08 22:39:47 | INFO    |   step   100  epoch 0.27  loss 0.28526
+2026-12-08 22:39:50 | INFO    |   step   125  epoch 0.33  loss 0.16181
+2026-12-08 22:39:53 | INFO    |   step   150  epoch 0.40  loss 0.13087
+2026-12-08 22:39:56 | INFO    |   step   175  epoch 0.47  loss 0.12878
+2026-12-08 22:39:59 | INFO    |   step   200  epoch 0.53  loss 0.10135
+2026-12-08 22:40:02 | INFO    |   step   225  epoch 0.60  loss 0.16940
+2026-12-08 22:40:05 | INFO    |   step   250  epoch 0.67  loss 0.19068
+2026-12-08 22:40:08 | INFO    |   step   275  epoch 0.73  loss 0.16811
+2026-12-08 22:40:11 | INFO    |   step   300  epoch 0.80  loss 0.11000
+2026-12-08 22:40:14 | INFO    |   step   325  epoch 0.87  loss 0.08546
+2026-12-08 22:40:16 | INFO    |   step   350  epoch 0.93  loss 0.11089
+2026-12-08 22:40:19 | INFO    |   step   375  epoch 1.00  loss 0.10952
+2026-12-08 22:40:19 | INFO    | Epoch 1 mean training loss 0.15932
+2026-12-08 22:40:22 | INFO    |   step   400  epoch 1.07  loss 0.08276
+2026-12-08 22:40:25 | INFO    |   step   425  epoch 1.13  loss 0.14953
+2026-12-08 22:40:28 | INFO    |   step   450  epoch 1.20  loss 0.08155
+2026-12-08 22:40:31 | INFO    |   step   475  epoch 1.27  loss 0.15774
+2026-12-08 22:40:34 | INFO    |   step   500  epoch 1.33  loss 0.08991
+2026-12-08 22:40:37 | INFO    |   step   525  epoch 1.40  loss 0.14396
+2026-12-08 22:40:40 | INFO    |   step   550  epoch 1.47  loss 0.06064
+2026-12-08 22:40:43 | INFO    |   step   575  epoch 1.53  loss 0.14722
+2026-12-08 22:40:46 | INFO    |   step   600  epoch 1.60  loss 0.10507
+2026-12-08 22:40:49 | INFO    |   step   625  epoch 1.67  loss 0.12501
+2026-12-08 22:40:52 | INFO    |   step   650  epoch 1.73  loss 0.13130
+2026-12-08 22:40:55 | INFO    |   step   675  epoch 1.80  loss 0.16608
+2026-12-08 22:40:58 | INFO    |   step   700  epoch 1.87  loss 0.13321
+2026-12-08 22:41:01 | INFO    |   step   725  epoch 1.93  loss 0.05191
+2026-12-08 22:41:03 | INFO    |   step   750  epoch 2.00  loss 0.15984
+2026-12-08 22:41:03 | INFO    | Epoch 2 mean training loss 0.11719 (-26.4% vs epoch 1)
+2026-12-08 22:41:04 | INFO    | Training finished in 89.5s: 2 of 2 epochs, 750 steps
+2026-12-08 22:41:04 | INFO    | Saved model to models/finetuned_3
+2026-12-08 22:41:11 | INFO    | Evaluated in 6.9s
+2026-12-08 22:41:11 | INFO    | ----------------------------------------------------------------------
+2026-12-08 22:41:11 | INFO    | FINE-TUNED METRICS (iteration 3) (eval n=1469; train n=6000 for reference)
+2026-12-08 22:41:11 | INFO    |   metric                              eval  eval 95% CI              train
+2026-12-08 22:41:11 | INFO    |   margin                            0.5688  [0.5399, 0.5967]        0.6006
+2026-12-08 22:41:11 | INFO    |   effect_size                       2.0905  [1.9340, 2.2617]        2.2842
+2026-12-08 22:41:11 | INFO    |   false_positive_rate               0.2671  [0.2368, 0.2974]        0.2424
+2026-12-08 22:41:11 | INFO    |   cluster_purity                    0.8128                          0.8382
+2026-12-08 22:41:11 | INFO    |   compatible_mean_similarity        0.7740                          0.7799
+2026-12-08 22:41:11 | INFO    |   incompatible_mean_similarity      0.2052                          0.1793
+2026-12-08 22:41:11 | INFO    |   auc_roc                           0.9067  [0.8904, 0.9216]        0.9262
+2026-12-08 22:41:11 | INFO    |   at threshold 0.50: accuracy 0.8285, balanced accuracy 0.8319, precision 0.7648, recall 0.9309, F1 0.8397
+2026-12-08 22:41:11 | INFO    |   confusion matrix: {'true_positive': 660, 'false_positive': 203, 'true_negative': 557, 'false_negative': 49}; predicted compatible share 0.5875
+2026-12-08 22:41:11 | INFO    |   Mann-Whitney U (compatible > incompatible): p = 1.44e-160
+2026-12-08 22:41:11 | INFO    | By category (eval):
+2026-12-08 22:41:11 | INFO    |   interests                    n= 278  d=  2.179  FPR= 0.324
+2026-12-08 22:41:11 | INFO    |   lifestyle                    n= 268  d=  1.920  FPR= 0.383
+2026-12-08 22:41:11 | INFO    |   values                       n= 267  d=  1.470  FPR= 0.437
+2026-12-08 22:41:11 | INFO    |   dealbreakers                 n= 215  d=  5.954  FPR= 0.000 vs all compatible pairs
+2026-12-08 22:41:11 | INFO    |   interests_and_values         n= 181  d=  1.239  FPR= 0.582
+2026-12-08 22:41:11 | INFO    |   interests_and_lifestyle      n= 129  d=  1.058  FPR= 0.266
+2026-12-08 22:41:11 | INFO    |   values_and_interests         n=  31  d= 16.392  FPR= 0.000
+2026-12-08 22:41:11 | INFO    |   values_and_lifestyle         n=  29  d=  5.034  FPR= 0.091 [small]
+2026-12-08 22:41:11 | INFO    |   dealbreakers_and_interests   n=  25  d=  0.164  FPR= 0.833 [small]
+2026-12-08 22:41:11 | INFO    |   lifestyle_and_interests      n=  24  d= 13.376  FPR= 0.000 [small]
+2026-12-08 22:41:11 | INFO    |   lifestyle_and_values         n=  22  d= 14.413  FPR= 0.000 [small]
+2026-12-08 22:41:11 | INFO    | By pair type (eval):
+2026-12-08 22:41:11 | INFO    |   compatible                 n= 315  mean sim=0.789 FPR=1.000 missed=0.033
+2026-12-08 22:41:11 | INFO    |   subtle_mismatch            n= 280  mean sim=0.777 FPR=1.000 missed=0.006
+2026-12-08 22:41:11 | INFO    |   dealbreaker                n= 215  mean sim=-0.059 FPR=0.000
+2026-12-08 22:41:11 | INFO    |   incompatible               n= 210  mean sim=-0.034 FPR=0.000
+2026-12-08 22:41:11 | INFO    |   llm_judged_compatible      n= 151  mean sim=0.657 missed=0.252
+2026-12-08 22:41:11 | INFO    |   llm_judged_incompatible    n= 148  mean sim=0.505 FPR=0.500
+2026-12-08 22:41:11 | INFO    |   complex_compatible         n=  92  mean sim=0.914 missed=0.000
+2026-12-08 22:41:11 | INFO    |   complex_incompatible       n=  58  mean sim=0.003 FPR=0.000
+2026-12-08 22:41:11 | INFO    | Worst false positives (incompatible, high similarity):
+2026-12-08 22:41:11 | INFO    |   0.928  girl: I can't deal with family time. I'm not a fan of following AI developments just as much | boy: I have zero interest in extended family more than anything. But I don't enjoy coding for fun as well  [compatible]
+2026-12-08 22:41:11 | INFO    |   0.927  girl: On any given weekend you'll find me enjoying meditation or writing stories | boy: On any given weekend you'll find me enjoying cycling or creative problem solving  [subtle_mismatch]
+2026-12-08 22:41:11 | INFO    |   0.923  girl: I dislike close family bonds | boy: I despise close family bonds  [compatible]
+2026-12-08 22:41:11 | INFO    |   0.910  boy: I don't enjoy building a family together | girl: I can't stand prioritizing family over work  [compatible]
+2026-12-08 22:41:11 | INFO    |   0.906  girl: I get excited about personal growth. I thrive on attending church too | boy: Two things define me: multigenerational households and practicing gratitude  [subtle_mismatch]
+2026-12-08 22:41:11 | INFO    | Worst missed matches (compatible, low similarity):
+2026-12-08 22:41:11 | INFO    |   -0.031  girl: On any given weekend you'll find me enjoying bird watching or tinkering with electronics | boy: I could do without canoeing more than anything. But I despise following AI developments as well  [compatible]
+2026-12-08 22:41:11 | INFO    |   0.077  boy: Two things define me: prioritizing family over work and job stability | girl: I stay away from work-life balance, and I'm turned off by family traditions  [compatible]
+2026-12-08 22:41:11 | INFO    |   0.077  boy: Two things define me: sketching and writing stories | girl: I've never been into film festivals. I can't deal with designing things too  [compatible]
+2026-12-08 22:41:11 | INFO    |   0.090  girl: I don't enjoy alone time, and I'm turned off by inner peace on weekends | boy: Two things define me: self-sufficiency and mindful living  [compatible]
+2026-12-08 22:41:11 | INFO    |   0.106  girl: I've never been into zero-waste living, especially when combined with dance clubs | boy: Two things define me: environmental volunteering and social events  [compatible]
+2026-12-08 22:41:11 | INFO    | ----------------------------------------------------------------------
+2026-12-08 22:41:11 | INFO    | SIDE BY SIDE (eval)
+2026-12-08 22:41:11 | INFO    |   metric                            baseline   iteration 2   iteration 3    Δ baseline        target
+2026-12-08 22:41:11 | INFO    |   margin                             -0.0788        0.5740        0.5688       +0.6476      ≥ 0.05 ✓
+2026-12-08 22:41:11 | INFO    |   effect_size                        -0.3640        2.1771        2.0905       +2.4545       ≥ 0.5 ✓
+2026-12-08 22:41:11 | INFO    |   false_positive_rate                 0.4803        0.2289        0.2671       -0.2132      ≤ 0.35 ✓
+2026-12-08 22:41:11 | INFO    |   cluster_purity                      0.5990        0.8325        0.8128       +0.2138      ≥ 0.65 ✓
+2026-12-08 22:41:11 | INFO    |   compatible_mean_similarity          0.4350        0.7704        0.7740       +0.3390              
+2026-12-08 22:41:11 | INFO    |   incompatible_mean_similarity        0.5137        0.1964        0.2052       -0.3085              
+2026-12-08 22:41:11 | INFO    |   auc_roc                             0.4008        0.9148        0.9067       +0.5059              
+2026-12-08 22:41:11 | INFO    | Keep? No: Cohen's d not higher than iteration 2
+2026-12-08 22:41:11 | INFO    | Next iteration: [overfitting] Training loss decreased but eval false_positive_rate worse than the previous kept iteration (overfitting); next try WARMUP_RATIO=0.1.
+2026-12-08 22:41:11 | INFO    | Wrote reports/metrics_3.json
+2026-12-08 22:41:11 | INFO    | Wrote reports/similarities_3.csv
+2026-12-08 22:41:11 | INFO    | Wrote data/embeddings/embeddings_3.npz
+2026-12-08 22:41:11 | INFO    | Wrote logs/iteration_log.md
+2026-12-08 22:41:11 | INFO    | TRAINING PHASE END 2026-12-08T22:41:11 (104.0s)
+2026-12-08 22:42:04,000 | INFO    | Advice corrected (advisor fix; training and metrics unchanged): [undertrained] Eval false_positive_rate worse than the previous kept iteration, and train metrics got worse too: this configuration learns less (undertraining, not overfitting). Keep the previous kept iteration's settings.

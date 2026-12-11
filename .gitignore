@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*/__pycache__/
+.venv/
+.pytest_cache/
+
+# Secrets — never commit (API keys); .env.example documents the settings
+.env
+.env.*
+!.env.example
+
+# Hugging Face datasets live in ~/.cache/huggingface; local exports go here
+# data/*
+data/dating-compatibility-pairs
+!data/.gitkeep
+
+data/backups
+.DS_Store
+
+# Fine-tuned models and embeddings (large, regenerated)
+models/
+data/embeddings/
