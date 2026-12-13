@@ -1,6 +1,6 @@
 # Mini Project 5 — Implementation Plan
 
-Source: `data/dating-compatibility-pairs/INSTRUCTIONS.md` (only its uncommented sections are in scope).
+Source: `specs/INSTRUCTIONS.md` (only its uncommented sections are in scope; it lived in the dataset folder until it was moved here so it could be tracked in git).
 Phases: 0 Project Initialization, 1 Exploration (Data Quality), 2 Baseline, 3 Training and re-evaluation.
 
 Work goes one phase at a time. Each phase ends with passing tests, a log entry and a check-in before the next.

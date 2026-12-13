@@ -67,7 +67,7 @@ Each dimension is the average of its components, each out of 100. Scores cover t
 - `tests/` — pytest tests (`pytest -m "not slow"`)
 - `data/` — local dataset exports and generated files (gitignored)
 - `logs/` — run logs
-- `specs/` — specs and design notes
+- `specs/` — the project brief (`INSTRUCTIONS.md`) and the implementation plan (`plan.md`)
 - `templates/` — prompt templates
 - `reports/` — metrics JSON, per-pair similarities CSV, `charts/`
 - `models/` — fine-tuned models (gitignored)
