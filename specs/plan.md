@@ -1,4 +1,4 @@
-# Mini Project 5 — Implementation Plan
+# AI Dating Compatibility — Implementation Plan
 
 Source: `specs/INSTRUCTIONS.md` (only its uncommented sections are in scope; it lived in the dataset folder until it was moved here so it could be tracked in git).
 Phases: 0 Project Initialization, 1 Exploration (Data Quality), 2 Baseline, 3 Training and re-evaluation.
